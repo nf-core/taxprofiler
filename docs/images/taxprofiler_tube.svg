@@ -2359,31 +2359,9 @@
        ry="0"
        inkscape:transform-center-y="89.060144"
        rx="5.0183396"
-       inkscape:transform-center-x="-1.1441547e-05" /><text
+       inkscape:transform-center-x="-1.1441547e-05" /><text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';text-align:center;text-anchor:middle;letter-spacing:0px;stroke-width:0.264583" x="-558.53917" y="193.57555" id="text15609-36-5-45-5-4"><tspan sodipodi:role="line" x="-558.53917" y="193.57555">Deacon</tspan><tspan sodipodi:role="line" x="-558.53917" y="198.86721">Hostile</tspan><tspan sodipodi:role="line" x="-558.53917" y="204.15887">minimap2</tspan></text><text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.8147px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:'Commissioner, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:0px;stroke-width:0.245543;stroke-dasharray:none"
-       x="-560.52795"
-       y="197.08984"
-       id="text15609-36-5-45-5-4"
-       transform="scale(1.013707,0.98647835)"><tspan
-         sodipodi:role="line"
-         id="tspan15191"
-         x="-560.52795"
-         y="197.08984">Deacon</tspan><tspan
-         sodipodi:role="line"
-         id="tspan15193"
-         x="-560.52795"
-         y="201.85822">Hostile</tspan><tspan
-         sodipodi:role="line"
-         id="tspan15195"
-         x="-560.52795"
-         y="206.62659">minimap2</tspan><tspan
-         sodipodi:role="line"
-         id="tspan15197"
-         x="-560.52795"
-         y="211.39497"></tspan></text><text
-       xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-611.85632"
        y="225.01926"
        id="text9610-5-1-3"><tspan
@@ -2399,21 +2377,7 @@
            inkscape:connector-curvature="0"
            d="m -265.04263,203.00733 h -0.35139 v -1.69543 c 0,-0.0108 -0.002,-0.0213 -0.003,-0.0318 -3.5e-4,-0.0673 -0.022,-0.13342 -0.0681,-0.18579 l -2.82141,-3.22298 c 0,-0.003 0,-0.003 -0.003,-0.003 -0.0168,-0.0189 -0.0364,-0.0343 -0.0571,-0.0479 -0.006,-0.004 -0.0122,-0.008 -0.0188,-0.0112 -0.0178,-0.01 -0.037,-0.0178 -0.0566,-0.0238 -0.005,-0.003 -0.0101,-0.004 -0.0154,-0.005 -0.0213,-0.005 -0.0435,-0.008 -0.0658,-0.008 h -6.93391 c -0.31663,0 -0.57384,0.25753 -0.57384,0.57391 v 4.66029 h -0.3513 c -0.45296,0 -0.82024,0.36707 -0.82024,0.82017 v 4.2653 c 0,0.45277 0.36728,0.82012 0.82024,0.82012 h 0.35134 v 2.91971 c 0,0.31632 0.2572,0.57387 0.57383,0.57387 h 9.46866 c 0.31633,0 0.57384,-0.25752 0.57384,-0.57387 v -2.91971 h 0.35139 c 0.45281,0 0.82016,-0.36735 0.82016,-0.82012 v -4.26516 c -3e-5,-0.4531 -0.36738,-0.8202 -0.82019,-0.8202 z m -10.39388,-4.66026 h 6.647 v 2.93603 c 0,0.15849 0.1286,0.28692 0.28692,0.28692 h 2.53472 v 1.43748 h -9.46864 z m 9.46867,13.33014 h -9.46867 v -2.76436 h 9.46864 v 2.76436 z"
            id="path5862-6-1-7-3-3-0-3"
-           style="stroke-width:0.139823" /><flowRoot
-           transform="matrix(0.13982277,0,0,0.13982277,-342.00126,-55.406772)"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-           id="flowRoot5864-0-0-6-6-1-3-3"
-           xml:space="preserve"><flowRegion
-             id="flowRegion5866-6-3-5-5-9-6-3"><rect
-               transform="scale(1,-1)"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';fill:#ffffff"
-               y="-1904.0004"
-               x="474.39999"
-               height="53.599998"
-               width="112"
-               id="rect5868-9-4-6-63-4-1-7" /></flowRegion><flowPara
-             id="flowPara5870-6-0-9-9-7-0-3"
-             style="font-size:32px;line-height:1.25">html</flowPara></flowRoot><path
+           style="stroke-width:0.139823" /><text xml:space="preserve" transform="matrix(0.13982277,0,0,0.13982277,-342.00126,-55.406772)" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-size:32px" x="474.39999" y="1885.600">html</text><path
            style="fill:#ffffff;stroke-width:0.139823"
            sodipodi:nodetypes="ccsscccccccccc"
            inkscape:connector-curvature="0"
@@ -2784,21 +2748,7 @@
            id="path10543"
            d="m 598.73267,1905.0888 h -2.51304 v 12.1255 c 0,0.076 -0.0119,0.1518 -0.0221,0.2284 -0.004,0.4815 -0.15713,0.9544 -0.48679,1.3291 l -20.17826,23.0502 c -0.006,0.01 -0.0118,0.01 -0.0161,0.014 -0.12027,0.1343 -0.2605,0.246 -0.4087,0.3427 -0.0439,0.029 -0.0882,0.054 -0.13415,0.08 -0.12844,0.07 -0.26468,0.1282 -0.40491,0.1702 -0.038,0.011 -0.0722,0.026 -0.1102,0.036 -0.15238,0.036 -0.31066,0.059 -0.47103,0.059 h -49.59068 c -2.26452,0 -4.10417,-1.8417 -4.10417,-4.1044 v -33.3298 h -2.51247 c -3.23944,0 -5.86611,-2.6255 -5.86611,-5.8661 v -30.5048 c 0,-3.2383 2.62667,-5.8655 5.86611,-5.8655 h 2.51266 v -20.8815 c 0,-2.2624 1.83965,-4.1043 4.10417,-4.1043 h 67.71875 c 2.26242,0 4.10417,1.8417 4.10417,4.1043 v 20.8815 h 2.51304 c 3.23849,0 5.86573,2.6272 5.86573,5.8655 v 30.5039 c -1.9e-4,3.2404 -2.62743,5.8661 -5.86592,5.8661 z m -74.33596,33.33 h 47.5386 v -20.9983 c 0,-1.1338 0.91983,-2.0521 2.05208,-2.0521 h 18.12807 v -10.2809 h -67.71875 z m 67.71894,-95.336 h -67.71894 v 19.7705 h 67.71875 v -19.7705 z"
            inkscape:connector-curvature="0"
-           sodipodi:nodetypes="scsccccccccssscsssscsssscsscsccsscccccccccc" /><flowRoot
-           xml:space="preserve"
-           id="flowRoot10545"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-           transform="matrix(1,0,0,-1,45.034643,3759.351)"><flowRegion
-             id="flowRegion10547"><rect
-               id="rect10549"
-               width="112"
-               height="53.599998"
-               x="474.39999"
-               y="-1904.0004"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';fill:#ffffff"
-               transform="scale(1,-1)" /></flowRegion><flowPara
-             id="flowPara10551"
-             style="font-size:32px;line-height:1.25">fastq</flowPara></flowRoot><path
+           sodipodi:nodetypes="scsccccccccssscsssscsssscsscsccsscccccccccc" /><text xml:space="preserve" transform="matrix(1,0,0,-1,45.034643,3759.351)" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-size:32px" x="474.39999" y="1885.600">fastq</text><path
            id="path10553"
            d="m 524.39681,1938.4637 h 47.5386 v -20.9983 c 0,-1.1338 0.91983,-2.0521 2.05208,-2.0521 h 18.12807 v -10.2809 h -67.71875 z m 67.71894,-95.336 h -67.71894 v 19.7705 h 67.71875 v -19.7705 z"
            inkscape:connector-curvature="0"
@@ -2808,21 +2758,7 @@
          inkscape:connector-curvature="0"
          d="m -745.04008,125.47636 h -0.41201 v -1.98793 c 0,-0.0127 -0.002,-0.025 -0.004,-0.0373 -4.1e-4,-0.0789 -0.0258,-0.15644 -0.0798,-0.21784 l -3.30819,-3.77904 c 0,-0.004 0,-0.004 -0.004,-0.004 -0.0197,-0.0221 -0.0427,-0.0402 -0.067,-0.0562 -0.007,-0.005 -0.0143,-0.009 -0.0221,-0.0131 -0.0209,-0.0115 -0.0434,-0.0209 -0.0664,-0.0279 -0.006,-0.004 -0.0119,-0.005 -0.018,-0.006 -0.025,-0.006 -0.051,-0.009 -0.0772,-0.009 h -8.1302 c -0.37126,0 -0.67284,0.30195 -0.67284,0.67292 v 5.46432 h -0.41191 c -0.53111,0 -0.96175,0.4304 -0.96175,0.96167 v 5.00117 c 0,0.53089 0.43064,0.96162 0.96175,0.96162 h 0.41195 v 3.42344 c 0,0.37089 0.30158,0.67288 0.67284,0.67288 h 11.10225 c 0.37091,0 0.67285,-0.30195 0.67285,-0.67288 v -3.42344 h 0.41201 c 0.53093,0 0.96166,-0.43073 0.96166,-0.96162 v -5.00101 c -3e-5,-0.53127 -0.43076,-0.96171 -0.96169,-0.96171 z m -12.1871,-5.46428 h 7.79378 v 3.44258 c 0,0.18583 0.15079,0.33642 0.33642,0.33642 h 2.97203 v 1.68548 h -11.10223 z m 11.10227,15.62995 h -11.10227 v -3.24129 h 11.10223 v 3.24129 z"
          id="path5862-6"
-         style="stroke-width:0.163946" /><flowRoot
-         transform="matrix(0.16394597,0,0,0.16394597,-835.81665,-177.9933)"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         id="flowRoot5864-0"
-         xml:space="preserve"><flowRegion
-           id="flowRegion5866-6"><rect
-             transform="scale(1,-1)"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';fill:#ffffff"
-             y="-1904.0004"
-             x="474.39999"
-             height="53.599998"
-             width="112"
-             id="rect5868-9" /></flowRegion><flowPara
-           id="flowPara5870-6"
-           style="font-size:32px;line-height:1.25">fastq</flowPara></flowRoot><path
+         style="stroke-width:0.163946" /><text xml:space="preserve" transform="matrix(0.16394597,0,0,0.16394597,-835.81665,-177.9933)" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-size:32px" x="474.39999" y="1885.600">fastq</text><path
          style="fill:#ffffff;stroke-width:0.163946"
          sodipodi:nodetypes="ccsscccccccccc"
          inkscape:connector-curvature="0"
@@ -2835,21 +2771,7 @@
            id="path10543-7"
            d="m 598.73267,1905.0888 h -2.51304 v 12.1255 c 0,0.076 -0.0119,0.1518 -0.0221,0.2284 -0.004,0.4815 -0.15713,0.9544 -0.48679,1.3291 l -20.17826,23.0502 c -0.006,0.01 -0.0118,0.01 -0.0161,0.014 -0.12027,0.1343 -0.2605,0.246 -0.4087,0.3427 -0.0439,0.029 -0.0882,0.054 -0.13415,0.08 -0.12844,0.07 -0.26468,0.1282 -0.40491,0.1702 -0.038,0.011 -0.0722,0.026 -0.1102,0.036 -0.15238,0.036 -0.31066,0.059 -0.47103,0.059 h -49.59068 c -2.26452,0 -4.10417,-1.8417 -4.10417,-4.1044 v -33.3298 h -2.51247 c -3.23944,0 -5.86611,-2.6255 -5.86611,-5.8661 v -30.5048 c 0,-3.2383 2.62667,-5.8655 5.86611,-5.8655 h 2.51266 v -20.8815 c 0,-2.2624 1.83965,-4.1043 4.10417,-4.1043 h 67.71875 c 2.26242,0 4.10417,1.8417 4.10417,4.1043 v 20.8815 h 2.51304 c 3.23849,0 5.86573,2.6272 5.86573,5.8655 v 30.5039 c -1.9e-4,3.2404 -2.62743,5.8661 -5.86592,5.8661 z m -74.33596,33.33 h 47.5386 v -20.9983 c 0,-1.1338 0.91983,-2.0521 2.05208,-2.0521 h 18.12807 v -10.2809 h -67.71875 z m 67.71894,-95.336 h -67.71894 v 19.7705 h 67.71875 v -19.7705 z"
            inkscape:connector-curvature="0"
-           sodipodi:nodetypes="scsccccccccssscsssscsssscsscsccsscccccccccc" /><flowRoot
-           xml:space="preserve"
-           id="flowRoot10545-5"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-           transform="matrix(1,0,0,-1,45.034643,3759.351)"><flowRegion
-             id="flowRegion10547-3"><rect
-               id="rect10549-5"
-               width="112"
-               height="53.599998"
-               x="474.39999"
-               y="-1904.0004"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';fill:#ffffff"
-               transform="scale(1,-1)" /></flowRegion><flowPara
-             id="flowPara10551-6"
-             style="font-size:32px;line-height:1.25">fastq</flowPara></flowRoot><path
+           sodipodi:nodetypes="scsccccccccssscsssscsssscsscsccsscccccccccc" /><text xml:space="preserve" transform="matrix(1,0,0,-1,45.034643,3759.351)" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-size:32px" x="474.39999" y="1885.600">fastq</text><path
            id="path10553-2"
            d="m 524.39681,1938.4637 h 47.5386 v -20.9983 c 0,-1.1338 0.91983,-2.0521 2.05208,-2.0521 h 18.12807 v -10.2809 h -67.71875 z m 67.71894,-95.336 h -67.71894 v 19.7705 h 67.71875 v -19.7705 z"
            inkscape:connector-curvature="0"
@@ -2859,21 +2781,7 @@
          inkscape:connector-curvature="0"
          d="m -745.04008,125.47636 h -0.41201 v -1.98793 c 0,-0.0127 -0.002,-0.025 -0.004,-0.0373 -4.1e-4,-0.0789 -0.0258,-0.15644 -0.0798,-0.21784 l -3.30819,-3.77904 c 0,-0.004 0,-0.004 -0.004,-0.004 -0.0197,-0.0221 -0.0427,-0.0402 -0.067,-0.0562 -0.007,-0.005 -0.0143,-0.009 -0.0221,-0.0131 -0.0209,-0.0115 -0.0434,-0.0209 -0.0664,-0.0279 -0.006,-0.004 -0.0119,-0.005 -0.018,-0.006 -0.025,-0.006 -0.051,-0.009 -0.0772,-0.009 h -8.1302 c -0.37126,0 -0.67284,0.30195 -0.67284,0.67292 v 5.46432 h -0.41191 c -0.53111,0 -0.96175,0.4304 -0.96175,0.96167 v 5.00117 c 0,0.53089 0.43064,0.96162 0.96175,0.96162 h 0.41195 v 3.42344 c 0,0.37089 0.30158,0.67288 0.67284,0.67288 h 11.10225 c 0.37091,0 0.67285,-0.30195 0.67285,-0.67288 v -3.42344 h 0.41201 c 0.53093,0 0.96166,-0.43073 0.96166,-0.96162 v -5.00101 c -3e-5,-0.53127 -0.43076,-0.96171 -0.96169,-0.96171 z m -12.1871,-5.46428 h 7.79378 v 3.44258 c 0,0.18583 0.15079,0.33642 0.33642,0.33642 h 2.97203 v 1.68548 h -11.10223 z m 11.10227,15.62995 h -11.10227 v -3.24129 h 11.10223 v 3.24129 z"
          id="path5862-6-9"
-         style="stroke-width:0.163946" /><flowRoot
-         transform="matrix(0.16394597,0,0,0.16394597,-835.81665,-177.9933)"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         id="flowRoot5864-0-1"
-         xml:space="preserve"><flowRegion
-           id="flowRegion5866-6-2"><rect
-             transform="scale(1,-1)"
-             style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';fill:#ffffff"
-             y="-1904.0004"
-             x="474.39999"
-             height="53.599998"
-             width="112"
-             id="rect5868-9-7" /></flowRegion><flowPara
-           id="flowPara5870-6-09"
-           style="font-size:32px;line-height:1.25">fasta</flowPara></flowRoot><path
+         style="stroke-width:0.163946" /><text xml:space="preserve" transform="matrix(0.16394597,0,0,0.16394597,-835.81665,-177.9933)" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-size:32px" x="474.39999" y="1885.600">fasta</text><path
          style="fill:#ffffff;stroke-width:0.163946"
          sodipodi:nodetypes="ccsscccccccccc"
          inkscape:connector-curvature="0"
@@ -2936,7 +2844,7 @@
        id="path1232-7-2-2-2-2-7-6-7-8"
        sodipodi:nodetypes="cssc" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-754.00665"
        y="181.60374"
        id="text15609-36-6"><tspan
@@ -2951,7 +2859,7 @@
          y="187.03911"
          id="tspan1305">falco</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-754.00665"
        y="233.4621"
        id="text15609-36-6-3"><tspan
@@ -2984,21 +2892,7 @@
            inkscape:connector-curvature="0"
            d="m -756.78281,123.90635 h -0.41201 v -1.98793 c 0,-0.0127 -0.002,-0.025 -0.004,-0.0373 -4.1e-4,-0.0789 -0.0258,-0.15644 -0.0798,-0.21784 l -3.30819,-3.77904 c 0,-0.004 0,-0.004 -0.004,-0.004 -0.0197,-0.0221 -0.0427,-0.0402 -0.067,-0.0562 -0.007,-0.005 -0.0143,-0.009 -0.0221,-0.0131 -0.0209,-0.0115 -0.0434,-0.0209 -0.0664,-0.0279 -0.006,-0.004 -0.0119,-0.005 -0.018,-0.006 -0.025,-0.006 -0.051,-0.009 -0.0772,-0.009 h -8.1302 c -0.37126,0 -0.67284,0.30195 -0.67284,0.67292 v 5.46432 h -0.41191 c -0.53111,0 -0.96175,0.4304 -0.96175,0.96167 v 5.00117 c 0,0.53089 0.43064,0.96162 0.96175,0.96162 h 0.41195 v 3.42344 c 0,0.37089 0.30158,0.67288 0.67284,0.67288 h 11.10225 c 0.37091,0 0.67285,-0.30195 0.67285,-0.67288 v -3.42344 h 0.41201 c 0.53093,0 0.96166,-0.43073 0.96166,-0.96162 v -5.00101 c -3e-5,-0.53127 -0.43076,-0.96171 -0.96169,-0.96171 z m -12.1871,-5.46428 h 7.79378 v 3.44258 c 0,0.18583 0.15079,0.33642 0.33642,0.33642 h 2.97203 v 1.68548 h -11.10223 z m 11.10227,15.62995 h -11.10227 v -3.24129 h 11.10223 v 3.24129 z"
            id="path5862-6-1-7-2-4-9-3-9-7"
-           style="stroke-width:0.163946" /><flowRoot
-           transform="matrix(0.16394597,0,0,0.16394597,-844.37058,-179.09115)"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-           id="flowRoot5864-0-0-6-3-4-1-6-1-4"
-           xml:space="preserve"><flowRegion
-             id="flowRegion5866-6-3-5-75-3-2-1-2-3"><rect
-               transform="scale(1,-1)"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';fill:#ffffff"
-               y="-1904.0004"
-               x="474.39999"
-               height="53.599998"
-               width="112"
-               id="rect5868-9-4-6-9-0-7-2-7-1" /></flowRegion><flowPara
-             id="flowPara5870-6-0-9-2-7-0-9-0-4"
-             style="font-size:32px;line-height:1.25">tsv</flowPara></flowRoot><path
+           style="stroke-width:0.163946" /><text xml:space="preserve" transform="matrix(0.16394597,0,0,0.16394597,-844.37058,-179.09115)" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-size:32px" x="474.39999" y="1885.600">tsv</text><path
            style="fill:#ffffff;stroke-width:0.163946"
            sodipodi:nodetypes="ccsscccccccccc"
            inkscape:connector-curvature="0"
@@ -3041,7 +2935,7 @@
        cy="193.67679"
        r="2.6458333" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-689.40692"
        y="164.12627"
        id="text15609-9"><tspan
@@ -3056,7 +2950,7 @@
          y="169.56163"
          id="tspan15611-1">AdapterRemoval</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-591.57025"
        y="164.00867"
        id="text15609-36-94"><tspan
@@ -3069,26 +2963,9 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';text-align:center;text-anchor:middle;stroke-width:0.264583"
          x="-591.57025"
          y="169.44403"
-         id="tspan53590-8">PRINSEQ++</tspan></text><text
+         id="tspan53590-8">PRINSEQ++</tspan></text><text xml:space="preserve" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';text-align:center;text-anchor:middle;letter-spacing:0px;stroke-width:0.264583" x="-558.53917" y="159.04063" id="text15609-36-5-45"><tspan sodipodi:role="line" x="-558.53917" y="159.04063">Deacon</tspan><tspan sodipodi:role="line" x="-558.53917" y="164.33229">Hostile</tspan><tspan sodipodi:role="line" x="-558.53917" y="169.62395">Bowtie2</tspan></text><text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:3.8147px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:'Commissioner, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:0px;stroke-width:0.264583"
-       x="-565.47272"
-       y="159.74829"
-       id="text15609-36-5-45"><tspan
-         sodipodi:role="line"
-         id="tspan15185"
-         x="-565.47272"
-         y="159.74829">Deacon</tspan><tspan
-         sodipodi:role="line"
-         id="tspan15187"
-         x="-565.47272"
-         y="164.51666">Hostile</tspan><tspan
-         sodipodi:role="line"
-         id="tspan15189"
-         x="-565.47272"
-         y="169.28503">Bowtie2</tspan></text><text
-       xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-651.59479"
        y="164.40565"
        id="text15609-36-6-5-36"><tspan
@@ -3128,7 +3005,7 @@
        cy="176.40294"
        r="2.6458333" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-689.98901"
        y="197.34311"
        id="text15609-3-2"><tspan
@@ -3143,7 +3020,7 @@
          y="202.77847"
          id="tspan1-4">Porechop</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-651.59479"
        y="198.04584"
        id="text15609-36-6-5-6-7"><tspan
@@ -3175,7 +3052,7 @@
        id="g13"
        transform="translate(-5.4486999)"><text
          xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+         style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
          x="-606.43304"
          y="197.16531"
          id="text15609-36-5-4-0-7"><tspan
@@ -3195,7 +3072,7 @@
          cy="210.79895"
          r="2.6458333" /></g><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-531.25555"
        y="198.72351"
        id="text15609-36-5-4-89-1"><tspan
@@ -3215,7 +3092,7 @@
        cy="210.79895"
        r="2.6458333" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-532.0296"
        y="164.18858"
        id="text15609-36-5-4-89-1-9"><tspan
@@ -3235,7 +3112,7 @@
        cy="176.40323"
        r="2.6458333" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-482.72522"
        y="189.29697"
        id="text15609-36-5-2-7"><tspan
@@ -3267,21 +3144,7 @@
            inkscape:connector-curvature="0"
            d="m -745.04008,125.47636 h -0.41201 v -1.98793 c 0,-0.0127 -0.002,-0.025 -0.004,-0.0373 -4.1e-4,-0.0789 -0.0258,-0.15644 -0.0798,-0.21784 l -3.30819,-3.77904 c 0,-0.004 0,-0.004 -0.004,-0.004 -0.0197,-0.0221 -0.0427,-0.0402 -0.067,-0.0562 -0.007,-0.005 -0.0143,-0.009 -0.0221,-0.0131 -0.0209,-0.0115 -0.0434,-0.0209 -0.0664,-0.0279 -0.006,-0.004 -0.0119,-0.005 -0.018,-0.006 -0.025,-0.006 -0.051,-0.009 -0.0772,-0.009 h -8.1302 c -0.37126,0 -0.67284,0.30195 -0.67284,0.67292 v 5.46432 h -0.41191 c -0.53111,0 -0.96175,0.4304 -0.96175,0.96167 v 5.00117 c 0,0.53089 0.43064,0.96162 0.96175,0.96162 h 0.41195 v 3.42344 c 0,0.37089 0.30158,0.67288 0.67284,0.67288 h 11.10225 c 0.37091,0 0.67285,-0.30195 0.67285,-0.67288 v -3.42344 h 0.41201 c 0.53093,0 0.96166,-0.43073 0.96166,-0.96162 v -5.00101 c -3e-5,-0.53127 -0.43076,-0.96171 -0.96169,-0.96171 z m -12.1871,-5.46428 h 7.79378 v 3.44258 c 0,0.18583 0.15079,0.33642 0.33642,0.33642 h 2.97203 v 1.68548 h -11.10223 z m 11.10227,15.62995 h -11.10227 v -3.24129 h 11.10223 v 3.24129 z"
            id="path5862-6-1-6"
-           style="stroke-width:0.163946" /><flowRoot
-           transform="matrix(0.16394597,0,0,0.16394597,-832.62785,-177.52114)"
-           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:0.01%;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-           id="flowRoot5864-0-0-1"
-           xml:space="preserve"><flowRegion
-             id="flowRegion5866-6-3-59"><rect
-               transform="scale(1,-1)"
-               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';fill:#ffffff"
-               y="-1904.0004"
-               x="474.39999"
-               height="53.599998"
-               width="112"
-               id="rect5868-9-4-4" /></flowRegion><flowPara
-             id="flowPara5870-6-0-90"
-             style="font-size:32px;line-height:1.25">db</flowPara></flowRoot><path
+           style="stroke-width:0.163946" /><text xml:space="preserve" transform="matrix(0.16394597,0,0,0.16394597,-832.62785,-177.52114)" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;font-size:32px" x="474.39999" y="1885.600">db</text><path
            style="fill:#ffffff;stroke-width:0.163946"
            sodipodi:nodetypes="ccsscccccccccc"
            inkscape:connector-curvature="0"
@@ -3295,7 +3158,7 @@
        y="190.888"
        ry="0.62671244" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-621.46716"
        y="169.03813"
        id="text15609-36-6-5-3-6"><tspan
@@ -3405,7 +3268,7 @@
        cy="165.70804"
        r="2.6458333" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-418.95819"
        y="73.574234"
        id="text44958-2-4-8-6-9-4"><tspan
@@ -3422,7 +3285,7 @@
          cy="53.645546"
          r="2.6458333" /><text
          xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+         style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
          x="-368.18661"
          y="49.597672"
          id="text44958-2-4-8-6-9-4-8-8"><tspan
@@ -3439,7 +3302,7 @@
          cy="53.645546"
          r="2.6458333" /><text
          xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+         style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
          x="-368.18661"
          y="49.597672"
          id="text44958-2-4-8-6-9-4-8-8-8"><tspan
@@ -3456,7 +3319,7 @@
          cy="53.645546"
          r="2.6458333" /><text
          xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+         style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
          x="-368.18661"
          y="49.597672"
          id="text44958-2-4-8-6-9-4-8-8-8-0"><tspan
@@ -3466,7 +3329,7 @@
            x="-368.18661"
            y="49.597672">Krona</tspan></text></g><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-464.42542"
        y="73.574234"
        id="text44958-52"><tspan
@@ -3476,7 +3339,7 @@
          x="-464.42542"
          y="73.574234">Kraken2</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-469.4144"
        y="60.996765"
        id="text44958-2-4"><tspan
@@ -3486,7 +3349,7 @@
          x="-469.4144"
          y="60.996765">KMCP</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-459.04272"
        y="111.31087"
        id="text44958-2-4-8"><tspan
@@ -3496,7 +3359,7 @@
          x="-459.04272"
          y="111.31087">MetaCache</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-468.81326"
        y="123.91798"
        id="text44958-2-4-8-6"><tspan
@@ -3506,16 +3369,16 @@
          x="-468.81326"
          y="123.91798">melon</tspan></text><text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro, @wght=700';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 700;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
-       x="-461.71829"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro, @wght=700';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 700;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       x="-461.53308"
        y="161.66032"
        id="text44958-2-4-8-6-9"><tspan
          sodipodi:role="line"
          id="tspan5047"
-         x="-461.71829"
+         x="-461.53308"
          y="161.66032">sourmash</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-457.59283"
        y="85.39817"
        id="text44958-5-4"><tspan
@@ -3545,14 +3408,14 @@
          cy="14.6768"
          r="2.6458333" /><text
          xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
-         x="-459.71161"
+         style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+         x="-460.24078"
          y="9.764019"
          id="text44958-0-3"><tspan
            sodipodi:role="line"
            id="tspan44956-6-0"
            style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';text-align:end;text-anchor:end;stroke-width:0.264583"
-           x="-459.71161"
+           x="-460.24078"
            y="9.764019">Centrifuge</tspan></text></g><g
        id="g7-3"
        transform="translate(-0.11312961,-16.249131)"><circle
@@ -3562,7 +3425,7 @@
          cy="14.708051"
          r="2.6458333" /><text
          xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+         style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
          x="-377.33054"
          y="10.660176"
          id="text44958-2-4-8-6-9-4-8-0"><tspan
@@ -3572,7 +3435,7 @@
            x="-377.33054"
            y="10.660176">Krona</tspan></text></g><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-471.01035"
        y="47.648827"
        id="text44958-0-8-7"><tspan
@@ -3582,7 +3445,7 @@
          x="-471.01035"
          y="47.648827">Kaiju</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-466.75375"
        y="149.06445"
        id="text44958-0-8-2-6"><tspan
@@ -3592,7 +3455,7 @@
          x="-466.75375"
          y="149.06445">mOTUs</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-468.62277"
        y="34.93589"
        id="text44958-0-8-2-1-8"><tspan
@@ -3602,7 +3465,7 @@
          x="-468.62277"
          y="34.93589">ganon</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-459.13586"
        y="136.48274"
        id="text44958-4-3"><tspan
@@ -3612,7 +3475,7 @@
          x="-459.13586"
          y="136.48274">MetaPhlAn</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-470.40924"
        y="98.809608"
        id="text44958-4-1-4"><tspan
@@ -3622,7 +3485,7 @@
          x="-470.40924"
          y="98.809608">MALT</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-461.35413"
        y="23.23472"
        id="text44958-4-1-9-2"><tspan
@@ -3692,7 +3555,7 @@
        cy="165.7393"
        r="2.6458333" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
        x="-327.69943"
        y="-5.7429981"
        id="text44958-0-3-4"><tspan
@@ -3954,7 +3817,7 @@
        id="path2500-5-22-0-80-9-2-1-4-2"
        sodipodi:nodetypes="cc" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
        x="-360.04279"
        y="205.8456"
        id="text15609-36-5-4-8-5"><tspan
@@ -3997,7 +3860,7 @@
        id="path7565-5-2-61"
        sodipodi:nodetypes="cc" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;stroke-width:0.264583"
        x="-677.02557"
        y="149.09183"
        id="text9610"><tspan
@@ -4007,7 +3870,7 @@
          y="149.09183"
          id="tspan22879">ADAPTER TRIMMING &amp; MERGING</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-587.02557"
        y="143.75662"
        id="text9610-5"><tspan
@@ -4022,7 +3885,7 @@
          y="149.19199"
          id="tspan26367">FILTERING</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-622.40759"
        y="143.75662"
        id="text9610-5-5"><tspan
@@ -4037,7 +3900,7 @@
          y="149.19199"
          id="tspan26367-2">ESTIMATION</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-544.99969"
        y="149.09183"
        id="text9610-5-6-8"><tspan
@@ -4047,7 +3910,7 @@
          id="tspan10108-7"
          sodipodi:role="line">HOST REMOVAL</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;stroke-width:0.264583"
        x="-677.49969"
        y="225.01926"
        id="text9610-1-0"><tspan
@@ -4057,7 +3920,7 @@
          y="225.01926"
          id="tspan22879-7-2">ADAPTER TRIMMING</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:center;letter-spacing:0px;text-anchor:middle;fill:#000000;stroke-width:0.264583"
        x="-782.08337"
        y="62.064716"
        id="text9610-1-0-9"><tspan
@@ -4067,7 +3930,7 @@
          y="62.064716"
          id="tspan22879-7-2-4">LEGEND</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-549.7934"
        y="225.01926"
        id="text9610-5-6-0-5"><tspan
@@ -4089,7 +3952,7 @@
        id="path7573-2-6"
        sodipodi:nodetypes="cc" /><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-490.39804"
        y="208.30247"
        id="text9610-5-6-4-8"><tspan
@@ -4357,7 +4220,7 @@
              rx="1.4964142"
              ry="1.4176555" /></g></g><text
          xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.3473px;line-height:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro, @wght=700';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 700;text-align:center;text-decoration-color:#000000;text-anchor:middle;opacity:1;fill:#000000;stroke:#f8f9fd;stroke-width:4.7283;stroke-linecap:round;stroke-opacity:0.00450451;stop-color:#000000"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:11.3473px;line-height:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro, @wght=700';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 700;text-align:center;text-decoration-color:#000000;text-anchor:middle;opacity:1;fill:#000000;stroke:#f8f9fd;stroke-width:4.7283;stroke-linecap:round;stroke-opacity:0.00450451;stop-color:#000000"
          x="-678.55603"
          y="20.627607"
          id="text9531"><tspan
@@ -4381,7 +4244,7 @@
            id="path2500-5-22-0-9-4-2-3-6-7"
            sodipodi:nodetypes="cc" /><text
            xml:space="preserve"
-           style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+           style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
            x="-689.56287"
            y="81.349976"
            id="text15609-36-9-4-0-5"><tspan
@@ -4395,7 +4258,7 @@
          id="path2500-5-22-0-9-4"
          sodipodi:nodetypes="cc" /><text
          xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+         style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
          x="-698.85687"
          y="72.409973"
          id="text15609-36-9-4"><tspan
@@ -4411,7 +4274,7 @@
            id="path2500-5-22-0-9-4-5"
            sodipodi:nodetypes="cc" /><text
            xml:space="preserve"
-           style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+           style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
            x="-699.69391"
            y="62.001972"
            id="text15609-36-9-4-3"><tspan
@@ -4431,7 +4294,7 @@
            id="path2500-5-22-0-8-1"
            sodipodi:nodetypes="cc" /><text
            xml:space="preserve"
-           style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+           style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
            x="-751.8233"
            y="257.98834"
            id="text15609-36-9"><tspan
@@ -4441,7 +4304,7 @@
              y="257.98834"
              id="tspan15611-0-6">Short Reads</tspan></text><text
            xml:space="preserve"
-           style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+           style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
            x="-752.4964"
            y="267.55862"
            id="text15609-36-93"><tspan
@@ -4458,7 +4321,7 @@
            cy="276.52042"
            r="2.6458333" /><text
            xml:space="preserve"
-           style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+           style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
            x="-636.40698"
            y="277.59781"
            id="text15609-36-9-4-5"><tspan
@@ -4475,7 +4338,7 @@
            cy="287.14484"
            r="2.6458333" /><text
            xml:space="preserve"
-           style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;stroke-width:0.264583"
+           style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;stroke-width:0.264583"
            x="-634.90625"
            y="288.62439"
            id="text15609-36-9-4-5-1"><tspan
@@ -4485,7 +4348,7 @@
              y="288.62439"
              id="tspan15611-0-6-7-62-2">Opt-out</tspan></text></g></g><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-362.51028"
        y="224.57957"
        id="text9610-5-6-4-6-8-8-1"><tspan
@@ -4495,7 +4358,7 @@
          y="224.57957"
          id="tspan115019-1-2">SUMMARY STATISTICS</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;letter-spacing:0px;fill:#000000;stroke-width:0.264583"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';letter-spacing:0px;fill:#000000;stroke-width:0.264583"
        x="-515.47601"
        y="-3.6975574"
        id="text9610-5-6-4-6-9"><tspan
@@ -4510,14 +4373,14 @@
          y="1.7378107"
          id="tspan111427-1">CLASSIFICATION</tspan></text><text
        xml:space="preserve"
-       style="font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:Commissioner;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
-       x="-469.87589"
+       style="font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro';text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+       x="-470.48444"
        y="173.72864"
        id="text5142"><tspan
          sodipodi:role="line"
          id="tspan5140"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';text-align:end;text-anchor:end;stroke-width:0.264583"
-         x="-469.87589"
+         x="-470.48444"
          y="173.72864">sylph</tspan></text><g
        id="g2040"
        transform="translate(0.38845859,-1.5538265)"><g
@@ -4540,14 +4403,14 @@
          cy="14.6768"
          r="2.6458333" /><text
          xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:Commissioner;-inkscape-font-specification:'Commissioner, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
-         x="-455.05014"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;line-height:1.25;font-family:'Maven Pro';-inkscape-font-specification:'Maven Pro Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:end;letter-spacing:0px;text-anchor:end;stroke-width:0.264583"
+         x="-458.43683"
          y="10.113255"
          id="text2038"
          inkscape:label="text2038"><tspan
            sodipodi:role="line"
            id="tspan2115"
-           x="-455.05014"
+           x="-458.43683"
            y="10.113255">Centrifuger</tspan></text></g><circle
        style="fill:#ffffff;stroke:#000000;stroke-width:2.64583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill;stop-color:#000000"
        id="path3447-9-5-3-5-2-2-2-0"
