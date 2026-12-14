@@ -129,6 +129,13 @@ workflow PIPELINE_INITIALISATION {
             }
             return [meta, run_accession, instrument_platform, fastq_1, fastq_2, fasta]
         }
+        // Mark the runs that run merging concatenates, so that the analysis_ready_fastqs publishing
+        // rules in conf/modules.config skip them and only publish the merged reads from MERGE_RUNS
+        .map { row -> [runMergingGroup(row[0]), row] }
+        .groupTuple()
+        .flatMap { _group, rows ->
+            rows.collect { row -> [row[0] + [is_multirun: !row[0].is_fasta && rows.size() > 1]] + row[1..-1] }
+        }
         .set { ch_samplesheet }
 
     // Perform cross-row input validation to ensure that all runs of a given sample share the same data type (single-end or paired-end).
@@ -274,6 +281,15 @@ def validateInputSamplesheet(input) {
     if (!endedness_ok && params.perform_runmerging && !params.shortread_qc_mergepairs) {
         error("[nf-core/taxprofiler] ERROR: If run merging is activated and short-read pair merging is disabled, all runs must be of same endedness. See https://nf-co.re/taxprofiler/usage#samplesheet-inputs. Check samplesheet for: ${meta}")
     }
+}
+
+//
+// Group of runs that MERGE_RUNS (workflows/taxprofiler.nf) concatenates: same meta apart from run_accession.
+// When short-read pairs are merged during read QC, the merged pairs become single-end, so single_end is ignored too.
+//
+def runMergingGroup(meta) {
+    def ignored_keys = params.perform_shortread_qc && params.shortread_qc_mergepairs ? ['run_accession', 'single_end'] : ['run_accession']
+    return meta - meta.subMap(ignored_keys)
 }
 
 //
