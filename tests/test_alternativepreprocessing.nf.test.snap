@@ -405,7 +405,7 @@
     "kraken2": {
         "content": [
             [
-                
+
             ],
             "2611_db2.kraken2.kraken2.report.txt contains string 'Saccharomyces cerevisiae S288C': true",
             "2612_db2.kraken2.kraken2.report.txt contains string 'Saccharomyces cerevisiae S288C': true",
