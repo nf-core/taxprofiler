@@ -23,6 +23,8 @@ The pipeline is built using [Nextflow](https://www.nextflow.io/) and processes d
 - [Filtlong](#filtlong) - Quality trimming and filtering for Nanopore data
 - [Nanoq](#nanoq) - Quality trimming and filtering for Nanopore data
 - [Bowtie2](#bowtie2) - Host removal for Illumina reads
+- [Hostile](#hostile) - Host removal for Illumina and Nanopore reads
+- [Deacon](#deacon) - Host removal for Illumina and Nanopore reads
 - [minimap2](#minimap2) - Host removal for Nanopore reads
 - [SAMtools stats](#samtools-stats) - Statistics from host removal
 - [SAMtools fastq](#samtools-fastq) - Converts unmapped BAM file to fastq format (minimap2 only)
@@ -31,6 +33,7 @@ The pipeline is built using [Nextflow](https://www.nextflow.io/) and processes d
 - [Kraken2](#kraken2) - Taxonomic classifier using exact k-mer matches
 - [KrakenUniq](#krakenuniq) - Taxonomic classifier that combines the k-mer-based classification and the number of unique k-mers found in each species
 - [Centrifuge](#centrifuge) - Taxonomic classifier that uses a novel indexing scheme based on the Burrows-Wheeler transform (BWT) and the Ferragina-Manzini (FM) index.
+- [Centrifuger](#centrifuger) - Taxonomic classifier for sequencing reads (bulk and single-cell data, short and long read) using FM-index with run-block compressed BWT.
 - [Kaiju](#kaiju) - Taxonomic classifier that finds maximum (in-)exact matches on the protein-level.
 - [Diamond](#diamond) - Sequence aligner for protein and translated DNA searches.
 - [MALT](#malt) - Sequence alignment and analysis tool designed for processing high-throughput sequencing data, especially in the context of metagenomics
@@ -38,6 +41,7 @@ The pipeline is built using [Nextflow](https://www.nextflow.io/) and processes d
 - [mOTUs](#motus) - Tool for marker gene-based OTU (mOTU) profiling.
 - [KMCP](#kmcp) - Taxonomic classifier that utilizes genome coverage information by splitting the reference genomes into chunks and stores k-mers in a modified and optimized COBS index for fast alignment-free sequence searching.
 - [ganon](#ganon) - Taxonomic classifier and profile that uses Interleaved Bloom Filters as indices based on k-mers/minimizers.
+- [Sourmash](#sourmash) - Searches, compares and analyzes genomic and metagenomic data.
 - [sylph](#sylph) - Taxonomic classifier that performs ultrafast average nucleotide identity (ANI) querying or metagenomic profiling for metagenomic shotgun samples.
 - [Melon](#Melon) - Taxonomic classifier that uses ribosomal marker genes to classify and quantify long-read metagenomic data.
 - [MetaCache](#metacache) - Taxonomic classifier using minhashing.
@@ -345,6 +349,48 @@ This directory will be present and contain the unmapped reads from the `.fastq` 
 For short-read unmapped reads, see [bowtie2](#bowtie2).
 :::
 
+### Hostile
+
+[Hostile](https://github.com/bede/hostile) removes host sequences from short and long read (meta)genomes, consuming single or paired FASTQ using specialised reference genomes.
+
+<details markdown="1">
+<summary>Output files</summary>
+
+- `hostile/`
+  - `fetch/`
+    - `*.{bt2,fa.gz,*mmi}`: bowtie2 indices (short read) or minimap2 index (long reads) of downloaded reference genome, only if `--save_hostremoval_index` supplied.
+  - `clean/`
+    - `<sample_id>_<accession_id>.clean_{1,2}.fastq.gz`: FASTQ file(s) with host reads removed, only if `-- save_hostremoval_unmapped` supplied.
+    - `<sample_id>_<accession_id>.json`: host removal statistics in JSON format.
+
+</details>
+
+By default nf-core/taxprofiler will only provide the `.json` file if host removal is turned on.
+You will only get FASTQ files if you specify to save `--save_hostremoval_unmapped` - these contain only unmapped reads.
+Alternatively, if you wish only to have the 'final' reads that go into classification/profiling (i.e., that may have additional processing), do not specify this flag but rather specify `--save_analysis_ready_fastqs`, in which case the reads will be in the folder `analysis_ready_reads`.
+
+:::info
+The resulting `.fastq` files may _not_ always be the 'final' reads that go into taxprofiling, if you also run other steps such as run merging etc..
+:::
+
+### Deacon
+
+[Deacon](https://github.com/bede/deacon) filters DNA sequences in FASTA/Q files and streams both for short and long reads.
+
+<details markdown="1">
+<summary>Output files</summary>
+
+- `deacon/`
+  - `index/`
+    - `*.idx`: deacon indices of reference genome, only if `--save_hostremoval_index` supplied.
+  - `filter/`
+    - `<sample_id>_<accession_id>{,_1,_2}.fq.gz`: FASTQ files containing the retained reads.
+    - `<sample_id>_<accession_id>.json`: detailed filtering statistics in json format
+
+</details>
+
+By default nf-core/taxprofiler will
+
 ### Analysis Ready Reads
 
 :::info
@@ -476,7 +522,7 @@ The output system of KrakenUniq can result in other `stdout` or `stderr` logging
 
 - `centrifuge/`
   - `<db_name>/`
-    - `<sample_id>.centrifuge.mapped.fastq.gz`: `FASTQ` files containing all mapped reads
+    - `<sample_id>.centrifuge.mapped.fastq.gz`: `FASTQ` files containing all reads that were classified against a reference
     - `<sample_id>.centrifuge.report.txt`: A classification report that summarises the taxonomic ID, the taxonomic rank, length of genome sequence, number of classified and uniquely classified reads
     - `<sample_id>.centrifuge.results.txt`: A file that summarises the classification assignment for a read, i.e read ID, sequence ID, score for the classification, score for the next best classification, number of classifications for this read
     - `<sample_id>.centrifuge.txt`: A Kraken2-style report that summarises the fraction abundance, taxonomic ID, number of k-mers, taxonomic path of all the hits in the centrifuge run for a given sample
@@ -485,6 +531,24 @@ The output system of KrakenUniq can result in other `stdout` or `stderr` logging
 </details>
 
 The main taxonomic classification files from Centrifuge are the `_combined_reports.txt`, `*report.txt`, `*results.txt` and the `*centrifuge.txt`. The latter is used by the taxpasta step. You will receive the `.fastq` files if you supply `--centrifuge_save_reads`.
+
+### Centrifuger
+
+[Centrifuger](https://github.com/mourisl/centrifuger) is a taxonomic sequence classifier (bulk and single-cell data, short and long read) using FM-index with run-block compressed BWT.
+
+<details markdown="1">
+<summary>Output files</summary>
+
+- `centrifuger/`
+  - `<db_name>/` - `<sample_id>.centrifuger.classification.tsv`: File containing classification assignment for each read (read ID, taxonomy ID, score, length etc.)
+    - `<sample_id>.centrifuger.report.tsv`: A kraken-style report that summarizes the taxID, taxonomic rank, length of genome sequence, number of classified reads and uniquely classified reads.
+    - `<sample_id>.centrifuge.classified.fq.gz`: FASTQ file containing classified reads (optional, if `--centrifuger_save_reads`.
+    - `<sample_id>.centrifuge.unclassified.fq.qz`: FASTQ file containng unclassified reads (optional, if `--centrifuger_save_reads`.
+    - `centrifuger_<id>_combined_reports.txt`: Combined multi-sample Kraken-style report (produced by KrakenTools' `combine_kreports.py`)
+
+  </details>
+
+The main taxonomic classification files from Centrifuger are the `_combined_reports.txt`, and the per-smaple `*report.tsv`. The latter is used by the taxpasta step. You will receive the `.fastq` files if you supply `--centrifuge_save_reads`.
 
 ### Kaiju
 
@@ -622,6 +686,24 @@ The main taxonomic classification file from KMCP is the `*kmcp.profile` which is
 Generally you will want to refer to the `combined_reports.txt` or `_report.tre` file. For further descriptions of the contents of each file, see the [ganon documentation](https://pirovc.github.io/ganon/outputfiles/).
 
 You will only receive the `.all`, `.lca`, and `.unc` files if you supply the `--ganon_save_readclassifications` parameter to the pipeline.
+
+### Sourmash
+
+[Sourmash](https://github.com/sourmash-bio/sourmash) quickly searches, compares, and analyzes genomic and metagenomic data sets using [sketches](https://sourmash.readthedocs.io/en/latest/sourmash-internals.html#signatures-and-sketches) - small, hashed representations of a sequence's k-mer content wrapped in signatures.
+
+<details markdown="1">
+<summary>Output files</summary>
+
+- `sourmash/`
+  - `<db_name>/`
+    - `<sample_id>.sourmash.sketch.sig`: Sourmash signsature file containing hashed k-mers (sketch) of the input reads. Signatures are compressed represenations of the sample's k-mer content, used downstream by `sourmash gather` to identify matching reference genomes.
+    - `<sample_id>.sourmash.gather.csv.gz`: Gather results - reference genomes matched to query reads with fraction of reads matched.
+    - `<sample_id>.sourmash.gather.with-lineages.csv.gz`: Gather results annotated with taxonomic lineages from the user-provided lineages CSV.
+    - `<sample_id>.sourmash.gather_unassigned.sig.zip`: Unassigned signatures (optional - if `--sourmash_save_unassigned`). Portion of the query signature not matched to any reference, saved as a signature file.
+    - `<sample_id>.sourmash.gather_matches.sig.zip`: Matched signatures from the database (optional - if `--sourmash_save_matches` is set).
+  </details>
+
+The main output for downstream taxonomic analysis is `<sample_id>_<db_name>.sourmash.gather.with-lineages.csv.gz`. The `<sample_id>_<db_name>.sourmash.gather.csv.gz` file is what MultiQC parses to produce summary plots.
 
 ### sylph
 
@@ -761,16 +843,20 @@ You can expect in the MultiQC reports either sections and/or general stats colum
 - porechop
 - filtlong
 - bowtie2
+- deacon
+- hostile
 - minimap2
 - samtools (stats)
 - kraken
 - bracken
 - centrifuge
+- centrifuger
 - kaiju
 - diamond
 - malt
 - motus
 - metaphlan
+- sourmash
 
 :::info
 The 'General Stats' table by default will only show statistics referring to pre-processing steps, and will not display possible values from each classifier/profiler, unless turned on by the user within the 'Configure Columns' menu or via a custom MultiQC config file (`--multiqc_config`).
@@ -791,4 +877,4 @@ For example, DIAMOND output does not have a dedicated section in the MultiQC HTM
 
 </details>
 
-[Nextflow](https://www.nextflow.io/docs/latest/tracing.html) provides excellent functionality for generating various reports relevant to the running and execution of the pipeline. This will allow you to troubleshoot errors with the running of the pipeline, and also provide you with other information such as launch commands, run times and resource usage.
+[Nextflow](https://docs.seqera.io/platform-cloud/reports/overview) provides excellent functionality for generating various reports relevant to the running and execution of the pipeline. This will allow you to troubleshoot errors with the running of the pipeline, and also provide you with other information such as launch commands, run times and resource usage.

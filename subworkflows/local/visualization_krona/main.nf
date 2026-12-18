@@ -23,15 +23,16 @@ workflow VISUALIZATION_KRONA {
     /*
         Split profile results based on tool they come from
     */
-    ch_input_profiles = ch_profiles.branch {
-        centrifuge: it[0]['tool'] == 'centrifuge'
-        kraken2: it[0]['tool'] == 'kraken2' || it[0]['tool'] == 'kraken2-bracken'
+    ch_input_profiles = ch_profiles.branch { meta, _profiles ->
+centrifuge: meta['tool'] == 'centrifuge'
+centrifuger: meta['tool'] == 'centrifuger'
+kraken2: meta['tool'] == 'kraken2' || meta['tool'] == 'kraken2-bracken'
         unknown: true
     }
-    ch_input_classifications = ch_classifications.branch {
-        kaiju: it[0]['tool'] == 'kaiju'
-        malt: it[0]['tool'] == 'malt'
-        unknown: true
+    ch_input_classifications = ch_classifications.branch { meta, _classifications ->
+kaiju: meta['tool'] == 'kaiju'
+malt: meta['tool'] == 'malt'
+unknown: true
     }
 
     /*
@@ -42,9 +43,9 @@ workflow VISUALIZATION_KRONA {
             [meta + [tool: meta.tool == 'bracken' ? 'kraken2-bracken' : meta.tool], report]
         }
         .mix(ch_input_profiles.centrifuge)
+        .mix(ch_input_profiles.centrifuger)
     KRAKENTOOLS_KREPORT2KRONA(ch_kraken_reports)
     ch_krona_text = ch_krona_text.mix(KRAKENTOOLS_KREPORT2KRONA.out.txt)
-    ch_versions = ch_versions.mix(KRAKENTOOLS_KREPORT2KRONA.out.versions.first())
 
     /*
         Combine Kaiju profiles with their databases
@@ -52,9 +53,9 @@ workflow VISUALIZATION_KRONA {
     ch_input_for_kaiju2krona = ch_input_classifications.kaiju
         .map { meta, kaiju_profiles -> [[meta['tool'], meta['db_name']], meta, kaiju_profiles] }
         .combine(ch_databases.map { meta, db -> [[meta['tool'], meta['db_name']], db] }, by: 0)
-        .multiMap { it ->
-            profiles: [it[1], it[2]]
-            db: it[3]
+        .multiMap { _key, meta, kaiju_profiles, db ->
+            profiles: [meta, kaiju_profiles]
+            db: db
         }
 
     /*
@@ -62,19 +63,17 @@ workflow VISUALIZATION_KRONA {
     */
     KAIJU_KAIJU2KRONA(ch_input_for_kaiju2krona.profiles, ch_input_for_kaiju2krona.db)
     ch_krona_text = ch_krona_text.mix(KAIJU_KAIJU2KRONA.out.txt)
-    ch_versions = ch_versions.mix(KAIJU_KAIJU2KRONA.out.versions.first())
 
     /*
         Convert Krona text files into html Krona visualizations
     */
 
     ch_krona_text_for_import = ch_krona_text
-        .map { [[id: it[0]['db_name'], tool: it[0]['tool']], it[1]] }
+        .map { meta, profiles -> [[id: meta['db_name'], tool: meta['tool']], profiles] }
         .groupTuple()
 
     KRONA_KTIMPORTTEXT(ch_krona_text_for_import)
     ch_krona_html = ch_krona_html.mix(KRONA_KTIMPORTTEXT.out.html)
-    ch_versions = ch_versions.mix(KRONA_KTIMPORTTEXT.out.versions.first())
 
     /*
         Convert MALT/MEGAN RMA2INFO files into html Krona visualisations
@@ -83,14 +82,11 @@ workflow VISUALIZATION_KRONA {
         MEGAN_RMA2INFO_KRONA(ch_input_classifications.malt, false)
         GUNZIP(MEGAN_RMA2INFO_KRONA.out.txt)
         ch_krona_taxonomy_for_input = GUNZIP.out.gunzip
-            .map { [[id: it[0]['db_name'], tool: it[0]['tool']], it[1]] }
+            .map { meta, classifications-> [[id: meta['db_name'], tool: meta['tool']], classifications] }
             .groupTuple()
 
         KRONA_KTIMPORTTAXONOMY(ch_krona_taxonomy_for_input, file(params.krona_taxonomy_directory, checkExists: true))
         ch_krona_html.mix(KRONA_KTIMPORTTAXONOMY.out.html)
-        ch_versions = ch_versions.mix(GUNZIP.out.versions.first())
-        ch_versions = ch_versions.mix(MEGAN_RMA2INFO_KRONA.out.versions.first())
-        ch_versions = ch_versions.mix(KRONA_KTIMPORTTAXONOMY.out.versions.first())
     }
 
     emit:

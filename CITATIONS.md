@@ -69,6 +69,14 @@
 
   > Danecek, P., Bonfield, J. K., Liddle, J., Marshall, J., Ohan, V., Pollard, M. O., Whitwham, A., Keane, T., McCarthy, S. A., Davies, R. M., & Li, H. (2021). Twelve years of SAMtools and BCFtools. GigaScience, 10(2). https://doi.org/10.1093/gigascience/giab008
 
+- [Hostile](https://doi.org/10.1093/bioinformatics/btad728)
+
+  > Constantinides, B., Hunt, M., Crook, D.W., 2023. Hostile: accurate decontamination of microbial host sequences. Bioinformatics 39. https://doi.org/10.1093/bioinformatics/btad728
+
+- [Deacon](https://doi.org/10.1101/2025.06.09.658732)
+
+> Constantinides, B., Lees, J., Crook, D.W., 2025. Deacon: fast sequence filtering and contaminant depletion. bioRxiv 2025.06.09.658732. https://doi.org/10.1101/2025.06.09.658732
+
 - [Bracken](https://doi.org/10.7717/peerj-cs.104)
 
   > Lu, J., Breitwieser, F. P., Thielen, P., & Salzberg, S. L. (2017). Bracken: estimating species abundance in metagenomics data. PeerJ. Computer Science, 3(e104), e104. https://doi.org/10.7717/peerj-cs.104
@@ -136,6 +144,15 @@
 - [MetaCache](https://doi.org/10.1093/bioinformatics/btx520)
 
   > Müller, A., Hundt, C., Hildebrandt, A., Hankeln, T., & Schmidt, B.(2017). MetaCache: context-aware classification of metagenomic reads using minhashing. Bioinformatics, 33(23), 3740–3748. https://doi.org/10.1093/bioinformatics/btx520
+
+- [Centrifuger](https://doi.org/10.1186/s13059-024-03244-4)
+
+  > Song, L. & Langmead B. (2023). Centrifuger: lossless compression of microbial genomes for efficient and accurate metagenomic sequence classification.
+  > Genome Biol. 2024 Apr 25;25(1):106. https://doi.org/10.1186/s13059-024-03244-4
+
+- [Sourmash](https://doi.org/10.21105/joss.06830)
+
+  > Irber, L., Pierce-Ward, N. T., Abuelanin, M., Alexander, H., Anant, A., Barve, K., Baumler, C., Botvinnik, O., Brooks, P., Dsouza, D., Gautier, L., Hera, M. R., Houts, H. E., Johnson, L. K., Klötzl, F., Koslicki, D., Lim, M., Lim, R., Nelson, B., Ogasawara, I., Reiter, T., Scott, C., Sjödin, A., Standage, D., Swamidass, S. J., Tiffany, C., Vemuri, P., Young, E., & Brown, C. T. (2024). sourmash v4: A multitool to quickly search, compare, and analyze genomic and metagenomic data sets. Journal of Open Source Software, 9(98), 6830. https://doi.org/10.21105/joss.06830
 
 ## Software packaging/containerisation tools
 

@@ -17,12 +17,12 @@ nextflow_pipeline {
         then {
             def stable_name_all            = getAllFilesFromDir(params.outdir, relative: true, includeDir: true, ignore: ['pipeline_info/*.{html,json,txt}'])
             // bbduk:  partly unstable files, see custom assertions
-            def stable_content_bowtie2     = getAllFilesFromDir(params.outdir, relative: false, includeDir: false, include :['bowtie2/align/**'], ignoreFile: 'tests/.nftignore')
             def stable_content_bracken     = getAllFilesFromDir(params.outdir, relative: false, includeDir: false, include :['bracken/**']      , ignoreFile: 'tests/.nftignore')
             // centrifuge:  partly unstable files, see custom assertions
-            // diamond:  partly unstable files, see custom assertions
             // fastp:  partly unstable files, see custom assertions
             // fastqc: no stable files, see stable_name_all
+            // deacon:  partly unstable files, see custom assertions
+            // diamond:  partly unstable files, see custom assertions
             def stable_content_ganon       = getAllFilesFromDir(params.outdir, relative: false, includeDir: false, include :['ganon/**']        , ignoreFile: 'tests/.nftignore')
             // kaiju: no stable files, see stable_name_all
             def stable_content_kraken2     = getAllFilesFromDir(params.outdir, relative: false, includeDir: false, include :['kraken2/**']      , ignoreFile: 'tests/.nftignore')
@@ -38,10 +38,9 @@ nextflow_pipeline {
             // pipeline_info: all unstable files, custom assertions from template at top
             // porechop_abi:  partly unstable files, see custom assertions
             def stable_content_samtools    = getAllFilesFromDir(params.outdir, relative: false, includeDir: false, include :['samtools/**']     , ignoreFile: 'tests/.nftignore')
-            // taxpasta:  partly unstable files, see custom assertions
             def stable_content_melon       = getAllFilesFromDir(params.outdir, relative: false, includeDir: false, include :['melon/**']        , ignoreFile: 'tests/.nftignore')
             def stable_content_sylph       = getAllFilesFromDir(params.outdir, relative: false, includeDir: false, include :['sylph/**']        , ignoreFile: 'tests/.nftignore')
-
+            // taxpasta:  partly unstable files, see custom assertions
 
             assertAll(
                 { assert workflow.success},
@@ -61,8 +60,6 @@ nextflow_pipeline {
                     ).match("bbduk")
                 },
 
-                //bowtie2
-                { assert snapshot (stable_content_bowtie2).match("bowtie2")},
 
                 //bracken
                 { assert snapshot (stable_content_bracken).match("bracken")},
@@ -73,6 +70,22 @@ nextflow_pipeline {
                         getAllFilesFromDir("$outputDir/centrifuge", include: ['**/*.centrifuge.results.txt']).collect{file -> file.getName() + " contains string '4392': " + file.text.contains("4392") },
                         getAllFilesFromDir("$outputDir/centrifuge", include: ['**/*.centrifuge.txt']).collect{file -> file.getName() + " contains string 'Homo sapiens': " + file.text.contains("Homo sapiens") }
                     ).match("centrifuge")
+                },
+
+                // centrifuger
+                { assert snapshot(
+                        getAllFilesFromDir("$outputDir/centrifuger", include: ['**/*.centrifuger.classification.tsv']).collect{file -> file.getName() + " contains string '9606': " + file.text.contains("9606") },
+                        getAllFilesFromDir("$outputDir/centrifuger", include: ['**/*.centrifuger.report.tsv']).collect{file -> file.getName() + " contains string 'Homo_sapiens': " + file.text.contains("Homo_sapiens") }
+                    ).match("centrifuger")
+                },
+
+                //deacon
+                { assert snapshot (
+                            file("$outputDir/deacon/filter/2612_ERR5766176.fq.gz").getName() + " contains string '@ERR5766176': " + path("$outputDir/deacon/filter/2612_ERR5766176.fq.gz").linesGzip.findAll { l -> l.contains('@ERR5766176.244998') },
+                            file("$outputDir/deacon/filter/2613_ERR5766181.fq.gz").getName() + " contains string '@ERR5766181': " + path("$outputDir/deacon/filter/2613_ERR5766181.fq.gz").linesGzip.findAll { l -> l.contains('@ERR5766181.305906') },
+                            file("$outputDir/deacon/filter/ERR3201952_ERR3201952.fq.gz").getName() + " contains string '@ERR3201952': " + path("$outputDir/deacon/filter/ERR3201952_ERR3201952.fq.gz").linesGzip.findAll { l -> l.contains('@ERR3201952.882919') },
+                            getAllFilesFromDir("$outputDir/deacon/filter", include: ['*.json']).collect { file -> file.getName() + " contains string 'version': " + file.text.contains("version")}
+                        ).match("deacon")
                 },
 
                 // DIAMOND
@@ -184,7 +197,6 @@ nextflow_pipeline {
                 // melon
                 { assert snapshot (stable_content_melon).match("melon")},
 
-
                 // nanoq
                 { assert snapshot (stable_content_nanoq).match("nanoq")},
 
@@ -222,9 +234,9 @@ nextflow_pipeline {
                 { assert snapshot(
                         file("$outputDir/taxpasta/bracken_db1.tsv").getName() + " contains string '9606': " + file("$outputDir/taxpasta/bracken_db1.tsv").text.contains("9606"),
                         file("$outputDir/taxpasta/centrifuge_db3.tsv").getName() + " contains string '131567': " + file("$outputDir/taxpasta/centrifuge_db3.tsv").text.contains("131567"),
-                        file("$outputDir/taxpasta/diamond_db1.tsv").getName() + " contains string '8058': " + file("$outputDir/taxpasta/diamond_db1.tsv").text.contains("8058"),
+                        file("$outputDir/taxpasta/diamond_db1.tsv").getName() + " contains string '8807': " + file("$outputDir/taxpasta/diamond_db1.tsv").text.contains("8807"),
                         file("$outputDir/taxpasta/diamond_db2.tsv").getName() + " contains string 'taxonomy_id': " + file("$outputDir/taxpasta/diamond_db2.tsv").text.contains("taxonomy_id"),
-                        file("$outputDir/taxpasta/diamond_db3.tsv").getName() + " contains string '8058': " + file("$outputDir/taxpasta/diamond_db3.tsv").text.contains("8058"),
+                        file("$outputDir/taxpasta/diamond_db3.tsv").getName() + " contains string '8807': " + file("$outputDir/taxpasta/diamond_db3.tsv").text.contains("8807"),
                         file("$outputDir/taxpasta/ganon_db1.tsv").getName() + " contains string 'taxonomy_id': " + file("$outputDir/taxpasta/ganon_db1.tsv").text.contains("taxonomy_id"),
                         file("$outputDir/taxpasta/kaiju_db5.tsv").getName() + " contains string '10239': " + file("$outputDir/taxpasta/kaiju_db5.tsv").text.contains("10239"),
                         file("$outputDir/taxpasta/kaiju_db6.tsv").getName() + " contains string '10239': " + file("$outputDir/taxpasta/kaiju_db6.tsv").text.contains("10239"),
@@ -242,6 +254,30 @@ nextflow_pipeline {
                             file("$outputDir/sylph/sylph_db1_combined_reports.tsv").getName() + " contains string 'Penicillium roqueforti': " + file("$outputDir/sylph/sylph_db1_combined_reports.tsv").text.contains("Penicillium roqueforti"),
                             stable_content_sylph
                         ).match("sylph")
+                },
+
+                // sourmash
+                { assert snapshot(
+                            // Sketch output
+                            getAllFilesFromDir("$outputDir/sourmash", include: ['**/*.sourmash.sketch.sig']).collect{ file -> file.getName() },
+                            // Gather output
+                            getAllFilesFromDir("$outputDir/sourmash/", include: ['**/*.sourmash.gather.csv.gz']).collect{file ->
+                                file.getName() + " contains string: " + (path(file.toString()).linesGzip.any { l -> l.contains('GCF_015533775.1') } || path(file.toString()).linesGzip.any { l -> l.contains('NC_012920.1') }) },
+                            // tax annotate output
+                            getAllFilesFromDir("$outputDir/sourmash", include: ['**/*.with-lineages.csv.gz']).collect{ file ->
+                                file.getName() + " contains string: " + (path(file.toString()).linesGzip.any { l -> l.contains('Penicillium roqueforti') } || path(file.toString()).linesGzip.any { l -> l.contains('Homo sapiens') }) },
+                            // Check prefetch CSV
+                            getAllFilesFromDir("$outputDir/sourmash/", include: ['**/*_prefetch.csv.gz']).collect{file ->
+                                file.getName() + " contains string: " + (path(file.toString()).linesGzip.any { l -> l.contains('GCF_015533775.1') } || path(file.toString()).linesGzip.any { l -> l.contains('NC_012920.1') }) },
+                            //minimum of 2 species check (only 2612 contains both)
+                            "2612_db1.sourmash.gather.with-lineages.csv.gz contains both species: " + (
+                                path("$outputDir/sourmash/db1/2612_db1.sourmash.gather.with-lineages.csv.gz").linesGzip.any { l ->l.contains('Penicillium roqueforti')} &&
+                                path("$outputDir/sourmash/db1/2612_db1.sourmash.gather.with-lineages.csv.gz").linesGzip.any { l ->l.contains('Homo sapiens')} ),
+                            // Check save .sig.zip files are present - check only, binary content
+                            getAllFilesFromDir("$outputDir/sourmash", include: ['**/*_matches.sig.zip']).collect{file -> file.getName() },
+                            getAllFilesFromDir("$outputDir/sourmash", include: ['**/*_prefetch.sig.zip']).collect{file -> file.getName() },
+                            getAllFilesFromDir("$outputDir/sourmash", include: ['**/*_unassigned.sig.zip']).collect{file -> file.getName() },
+                        ).match("sourmash")
                 },
             )
         }

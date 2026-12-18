@@ -91,10 +91,10 @@
                 "pipeline_info/nf_core_taxprofiler_software_mqc_versions.yml"
             ]
         ],
-        "timestamp": "2026-06-07T23:12:11.263323",
+        "timestamp": "2026-12-18T11:26:24.215316007",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "-profile test_minimal": {
@@ -104,14 +104,14 @@
                     "fastqc": "0.12.1"
                 },
                 "Workflow": {
-                    "nf-core/taxprofiler": "v2.0.1"
+                    "nf-core/taxprofiler": "v3.0.0"
                 }
             }
         ],
-        "timestamp": "2026-04-09T17:29:53.052558776",
+        "timestamp": "2026-12-18T11:26:24.195845931",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     }
 }

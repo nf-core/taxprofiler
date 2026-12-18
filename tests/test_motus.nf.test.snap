@@ -62,7 +62,7 @@
                 "multiqc/multiqc_data/multiqc_sources.txt",
                 "multiqc/multiqc_plots",
                 "multiqc/multiqc_plots/pdf",
-                "multiqc/multiqc_plots/pdf/fastqc-status-check-heatmap.pdf",
+                  "multiqc/multiqc_plots/pdf/fastqc-status-check-heatmap.pdf",
                 "multiqc/multiqc_plots/pdf/fastqc_adapter_content_plot.pdf",
                 "multiqc/multiqc_plots/pdf/fastqc_overrepresented_sequences_plot.pdf",
                 "multiqc/multiqc_plots/pdf/fastqc_per_base_n_content_plot.pdf",
@@ -128,10 +128,10 @@
                 "taxpasta/motus_db1.tsv"
             ]
         ],
-        "timestamp": "2026-06-08T14:09:01.241609",
+        "timestamp": "2026-12-18T11:31:08.874543143",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "-profile test_motus": {
@@ -141,32 +141,32 @@
                     "fastqc": "0.12.1"
                 },
                 "MOTUS_MERGE": {
-                    "motus": "3.0.3"
+                    "motus": "3.1.0"
                 },
                 "MOTUS_PREPLONG": {
-                    "motus": "3.0.3"
+                    "motus": "3.1.0"
                 },
                 "MOTUS_PROFILE": {
-                    "motus": "3.0.3"
+                    "motus": "3.1.0"
                 },
                 "TAXPASTA_MERGE": {
                     "taxpasta": "0.7.0"
                 },
                 "Workflow": {
-                    "nf-core/taxprofiler": "v2.0.1"
+                    "nf-core/taxprofiler": "v3.0.0"
                 }
             }
         ],
-        "timestamp": "2026-06-08T14:09:01.195046",
+        "timestamp": "2026-12-18T11:31:08.860049066",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "motus": {
         "content": [
             [
-                
+
             ],
             [
                 "2612_ERR5766176_B_db1.log contains string 'Finished computation': true",
@@ -185,10 +185,10 @@
             "motus_db1_combined_reports.txt contains string 'unassigned': true",
             "motus_db1.tsv contains string '165179': true"
         ],
-        "timestamp": "2026-06-08T14:09:01.852248",
+        "timestamp": "2026-12-18T11:31:08.995710504",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     }
 }

@@ -12,7 +12,7 @@ In addition to this page, you can find additional usage information on the follo
 
 - [Tutorials](usage/tutorials.md)
 - [FAQ and Troubleshooting](usage/faq-troubleshooting.md)
-- [Developing](usage/developing.md)
+- [Developing](https://github.com/nf-core/taxprofiler/blob/dev/docs/CONTRIBUTING.md)
 
 ## General Usage
 
@@ -142,6 +142,7 @@ bracken,db1,;-r 150,/<path>/<to>/bracken/testdb-bracken.tar.gz
 kraken2,db2,--quick,/<path>/<to>/kraken2/testdb-kraken2.tar.gz
 krakenuniq,db3,,/<path>/<to>/krakenuniq/testdb-krakenuniq.tar.gz
 centrifuge,db1,,/<path>/<to>/centrifuge/minigut_cf.tar.gz
+centrifuger,db1,,/<path>/<to>/centrifuger/testdb_centrifuger.tar.gz
 metaphlan,db1,,/<path>/<to>/metaphlan/metaphlan_database/
 motus,db_mOTU,,/<path>/<to>/motus/motus_database/
 ganon,db1,,/<path>/<to>/ganon/test-db-ganon.tar.gz
@@ -149,6 +150,7 @@ kmcp,db1,;-I 20,/<path>/<to>/kmcp/test-db-kmcp.tar.gz
 sylph,db1,-m 80,/<path>/<to>/sylph/test-db-sylph.tar.gz
 melon,db1,,/<path>/<to>/melon/test-db-melon.tar.gz
 metacache,db1,,/<path>/<to>/metacache/test-db-metacache.tar.gz
+sourmash,db1,;--threshold-bp 0;,short,/<path>/<to>/sourmash/testdb-sourmash.tar.gz
 ```
 
 ```csv
@@ -159,6 +161,7 @@ bracken,db1,;-r 150,short,/<path>/<to>/bracken/testdb-bracken.tar.gz
 kraken2,db2,--quick,short,/<path>/<to>/kraken2/testdb-kraken2.tar.gz
 krakenuniq,db3,,short;long,/<path>/<to>/krakenuniq/testdb-krakenuniq.tar.gz
 centrifuge,db1,,short,/<path>/<to>/centrifuge/minigut_cf.tar.gz
+centrifuger,db1,,short,/<path>/<to>/centrifuger/testdb_centrifuger.tar.gz
 metaphlan,db1,,short,/<path>/<to>/metaphlan/metaphlan_database/
 motus,db_mOTU,,long,/<path>/<to>/motus/motus_database/
 ganon,db1,,short,/<path>/<to>/ganon/test-db-ganon.tar.gz
@@ -166,10 +169,11 @@ kmcp,db1,;-I 20,short,/<path>/<to>/kmcp/test-db-kmcp.tar.gz
 sylph,db1,-m 80,long,/<path>/<to>/sylph/test-db-sylph.tar.gz
 melon,db1,,long,/<path>/<to>/melon/test-db-melon.tar.gz
 metacache,db1,,long,/<path>/<to>/metacache/test-db-metacache.tar.gz
+sourmash,db1,;--threshold-bp 0;,short,/<path>/<to>/sourmash/testdb-sourmash.tar.gz
 ```
 
 :::warning
-For Bracken, KMCP and sylph, which are two step profilers, nf-core/taxprofiler has a special way of passing parameters to each steps!
+For Bracken, KMCP, sylph and sourmash which are two step profilers, nf-core/taxprofiler has a special way of passing parameters to each steps!
 
 For Bracken, if you wish to supply any parameters to both the Kraken or Bracken steps or just the Bracken step, you **must** have a _semi-colon_ `;` list in the `db_params` column. This allows you to specify the Kraken2 parameters before and Bracken parameters after the `;`. This is particularly important if you supply a Bracken database with a non-default read length parameter. If you do not have any parameters to specify, you can leave this column empty. If you wish to provide settings to _just_ the Kraken2 step of the Bracken profiling, you can supply a normal string to the column without a semi-colon. If you wish to supply parameters to only Bracken (and keep default Kraken2 parameters), then you supply a string to the column starting with `;` and the Bracken parameters _after_.
 
@@ -178,6 +182,8 @@ Similarly, for KMCP, if you want to supply parameters for both the first (KMCP s
 This allows you to specify the KMCP search and the KMCP profile parameters, separated by `;`. If you do not have any parameters to specify, you can leave this as empty.
 
 The logic is the same for sylph classifier. If you want to supply parameters for both the first (sylph profile) and the _second step_ (sylph-tax taxprof), you **must** have a _semi-colon_ separated`;` list in `db_params`. If you wish to provide parameters to just sylph profile, you do not need the `;`. If you want to supply parameters to just sylph-tax taxprof (and keep sylph profile parameters at default), then you must start the string with `;` and the sylph-tax taxprof parameters come _after_ the semi colon. If you do not wish to modify any parameters, you can leave the column empty (i.e. the `;` is not necessary).
+
+The logic is the same for sourmash, which uses a three-step workflow (sketch, gather, tax annotate), the `db_params` column uses `;` to separate arguments for each step: `<sketch_args>;<gather_args>;<tax_args>`. For example, `;--threshold-bp 0;` applies `--threshold-bp 0` to the gather step only, keeping sketch and tax annotate at defaults. If no parameters are needed, leave the column empty.
 :::
 
 Column specifications are as follows:
@@ -206,6 +212,7 @@ The (uncompressed) database paths (`db_path`) for each tool are expected to cont
 
 - [**Bracken**:](usage/tutorials.md#bracken-custom-database) output of the combined `kraken2-build` and `bracken-build` process.
 - [**Centrifuge**:](usage/tutorials.md#centrifuge-custom-database) output of `centrifuge-build`.
+- [**Centrifuger**:](usage/tutorials.md#centrifuger-custom-database) output of `centrifuger-build`.
 - [**DIAMOND**:](usage/tutorials.md#diamond-custom-database) output of `diamond makedb`.
 - [**Kaiju**:](usage/tutorials.md#kaiju-custom-database) output of `kaiju-makedb`.
 - [**Kraken2**:](usage/tutorials.md#kraken2-custom-database) output of `kraken2-build` command(s).
@@ -386,9 +393,9 @@ Removal of possible-host reads from FASTQ files prior classification/profiling c
 
 Similarly to complexity filtering, host-removal can be useful for runtime optimisation and reduction in misclassified reads. It is not always necessary to report classification of reads from a host when you already know the host of the sample, therefore you can gain a run-time and computational advantage by removing these prior typically resource-heavy classification/profiling with more efficient methods. Furthermore, particularly with human samples, you can reduce the number of false positives during classification/profiling that occur due to host-sequence contamination in reference genomes on public databases.
 
-nf-core/taxprofiler currently offers host-removal via alignment against a reference genome with Bowtie2 for short reads and minimap2 for long reads, and the use of the unaligned reads for downstream classification/profiling.
+nf-core/taxprofiler currently offers host-removal via minimizer sketching with Deacon for both short and long reads. For short reads, host removal can alternatively be performed via alignment against a reference genome using Bowtie2 or with Hostile that is using pre-defined indices. For long reads, hostile or minimap2 are offered as alternatives to Deacon. The filtered reads are then used for downstream classification/profiling.
 
-You can supply your reference genome in FASTA format with `--hostremoval_reference`. You can also optionally supply a directory containing pre-indexed Bowtie2 index files with `--shortread_hostremoval_index` or a minimap2 `.mmi` file for `--longread_hostremoval_index`, however nf-core/taxprofiler will generate these for you if necessary. Pre-supplying the index directory or files can greatly speed up the process, and these can be re-used.
+For Deacon, Bowtie2, and minimap2, you can supply your reference genome in FASTA format with `--hostremoval_reference`. You can also optionally supply a directory containing pre-indexed Deacon/Bowtie2 index files with `--shortread_hostremoval_index` or a minimap2 `.mmi` file for `--longread_hostremoval_index`, however nf-core/taxprofiler will generate these for you if necessary. Pre-supplying the index directory or files can greatly speed up the process, and these can be re-used. For Hostile, you specifically need a name of the reference to either download or find the correct files in the index directory.
 
 :::tip
 If you have multiple taxa or sequences you wish to remove (e.g., the host genome and then also PhiX - common quality-control reagent during sequencing) you can simply concatenate the FASTAs of each taxa or sequences into a single reference file.
@@ -452,6 +459,10 @@ See [Full database sheet](#full-database-sheet) for more information.
 
 Centrifuge currently does not accept FASTA files as input, therefore no output will be produced for these input files.
 
+##### Centrifuger
+
+Centrifuge currently does not accept FASTA files as input, therefore no output will be produced for these input files.
+
 ##### DIAMOND
 
 DIAMOND can only accept a single input read file. When run DIAMOND on paired-end reads without merging, only the `read1` file will be used.
@@ -502,6 +513,14 @@ Therefore currently nf-core/taxprofiler does not run ganon on data specified as 
 
 KMCP is only suitable for short-read metagenomic profiling, with much lower sensitivity on long-read datasets. Therefore, nf-core/taxprofiler does not currently run KMCP on data specified as being sequenced with `OXFORD_NANOPORE` in the input samplesheet.
 
+##### Sourmash
+
+Sourmash requires a database with per-genome signatures for meaningful taxonomic profiling. Databases built with `sourmash sketch --merge` collapse all references into a single signature and cannot be resolved to species-level taxonomy. Ensure your database contains one signature per reference genome, named by its accession, with matching identifiers in the lineages CSV.
+
+The default `--threshold-bp` in `sourmash gather` is 50 kbp, meaning only matches with at least 50 kbp of overlap are reported. For samples with small overlaps (e.g., small test datasets or targeted sequencing), lower this via the `db_params` in the database sheet (e.g. `;--threshold-bp 0;`).
+
+The sourmash database file must be a tarball (`.tar.gz`) containing both `sourmash-db.zip` and `lineages.csv.gz`.
+
 ##### sylph
 
 There are no specific tips or suggestions currently for sylph.
@@ -523,6 +542,7 @@ nf-core/taxprofiler supports generation of Krona interactive pie chart plots for
 
 - Kraken2
 - Centrifuge
+- Centrifuger
 - Kaiju
 - MALT
 
@@ -542,6 +562,7 @@ The following tools will produce multi-sample taxon tables:
 
 - **Bracken** (via bracken's `combine_bracken_outputs.py` script)
 - **Centrifuge** (via KrakenTools' `combine_kreports.py` script)
+- **Centrifuger** (via KrakenTools' `combine_kreports.py` script)
 - **Kaiju** (via Kaiju's `kaiju2table` tool)
 - **Kraken2** (via KrakenTools' `combine_kreports.py` script)
 - **MetaPhlAn** (via MetaPhlAn's `merge_metaphlan_tables.py` script)
@@ -580,7 +601,7 @@ If you want to remove host reads from short-read input for use in `metaval`, add
 
 If you want to remove host reads from long-read input for use in `metaval`, additionally include `--perform_longread_hostremoval --save_hostremoval_unmapped --hostremoval_reference '/path/to/host/genome'`.
 
-By default, the `metaval` config will turn on all of `--run_kraken2 --kraken2_save_readclassifications`, `--run_centrifuge` and `--run_diamond`.
+By default, the `metaval` config will turn on all of `--run_kraken2 --kraken2_save_readclassifications`, `--run_centrifuge`, and `--run_diamond`.
 If you only wish to run one or two, specify `--run_<tool> false`
 
 ### Updating the pipeline
@@ -641,7 +662,7 @@ If `-profile` is not specified, the pipeline will run locally and expect all sof
 - `apptainer`
   - A generic configuration profile to be used with [Apptainer](https://apptainer.org/)
 - `wave`
-  - A generic configuration profile to enable [Wave](https://seqera.io/wave/) containers. Use together with one of the above (requires Nextflow ` 24.03.0-edge` or later).
+  - A generic configuration profile to enable [Wave](https://seqera.io/wave/) containers. Use together with one of the above (requires Nextflow `24.03.0-edge` or later).
 - `conda`
   - A generic configuration profile to be used with [Conda](https://conda.io/docs/). Please only use Conda as a last resort i.e. when it's not possible to run the pipeline with Docker, Singularity, Podman, Shifter, Charliecloud, or Apptainer.
 

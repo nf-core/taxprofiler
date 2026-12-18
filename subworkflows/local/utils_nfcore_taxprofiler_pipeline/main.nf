@@ -89,6 +89,7 @@ workflow PIPELINE_INITIALISATION {
         before_text,
         after_text,
         command,
+        null
     )
 
     //
@@ -102,7 +103,7 @@ workflow PIPELINE_INITIALISATION {
     // Validate and create channel from input file provided through params.input
     //
 
-      channel
+    channel
         .fromList(samplesheetToList(input, "${projectDir}/assets/schema_input.json"))
         .map { meta, run_accession, instrument_platform, fastq_1, fastq_2, fasta ->
             meta.run_accession = run_accession
@@ -164,15 +165,32 @@ workflow PIPELINE_INITIALISATION {
     if (params.shortread_complexityfilter_tool == 'fastp' && (params.perform_shortread_qc == false || params.shortread_qc_tool != 'fastp')) {
         error("ERROR: [nf-core/taxprofiler] cannot use fastp complexity filtering if preprocessing not turned on and/or tool is not fastp. Please specify --perform_shortread_qc and/or --shortread_qc_tool 'fastp'")
     }
-    if (params.perform_shortread_hostremoval && !params.hostremoval_reference) {
-        error("ERROR: [nf-core/taxprofiler] --shortread_hostremoval requested but no --hostremoval_reference FASTA supplied. Check input.")
+
+    // Input parameter validation
+
+    if (params.perform_shortread_hostremoval) {
+        if ((params.shortread_hostremoval_tool == 'bowtie2' || params.shortread_hostremoval_tool == 'deacon') && !params.hostremoval_reference) {
+            error("ERROR: [nf-core/taxprofiler] --shortread_hostremoval with ${params.shortread_hostremoval_tool} requested, but no --hostremoval_reference FASTA supplied. Check input.")
+        }
+        if ((params.shortread_hostremoval_tool == 'bowtie2' || params.shortread_hostremoval_tool == 'deacon') && params.shortread_hostremoval_index) {
+            error("ERROR: [nf-core/taxprofiler] --shortread_hostremoval_index provided but no --hostremoval_reference FASTA supplied. Check input.")
+        }
+
+        if (params.shortread_hostremoval_tool == 'hostile' && !params.hostremoval_hostile_referencename) {
+            error("ERROR: [nf-core/taxprofiler] --shortread_hostremoval with Hostile requested, but --hostremoval_hostile_referencename not supplied. Check input.")
+        }
     }
-    if (params.perform_shortread_hostremoval && !params.hostremoval_reference && params.shortread_hostremoval_index) {
-        error("ERROR: [nf-core/taxprofiler] --shortread_hostremoval_index provided but no --hostremoval_reference FASTA supplied. Check input.")
+
+    if (params.perform_longread_hostremoval) {
+        if (!params.hostremoval_reference && params.longread_hostremoval_index) {
+            error("ERROR: [nf-core/taxprofiler] --longread_hostremoval_index provided but no --hostremoval_reference FASTA supplied. Check input.")
+        }
+
+        if (params.longread_hostremoval_tool == 'hostile' && !params.hostremoval_hostile_referencename) {
+            error("ERROR: [nf-core/taxprofiler] --longread_hostremoval with Hostile requested, but --hostremoval_hostile_referencename not supplied. Check input.")
+        }
     }
-    if (params.perform_longread_hostremoval && !params.hostremoval_reference && params.longread_hostremoval_index) {
-        error("ERROR: [nf-core/taxprofiler] --longread_hostremoval_index provided but no --hostremoval_reference FASTA supplied. Check input.")
-    }
+
     if (!params.shortread_qc_mergepairs && params.run_malt) {
         log.warn("[nf-core/taxprofiler] MALT does not accept uncollapsed paired-reads. Pairs will be profiled as separate files.")
     }
@@ -228,7 +246,7 @@ workflow PIPELINE_COMPLETION {
                 plaintext_email,
                 outdir,
                 monochrome_logs,
-                multiqc_reports.getVal(),
+                multiqc_reports.isBound() ? multiqc_reports.getVal() : [],
             )
         }
 
@@ -273,7 +291,6 @@ def toolCitationText() {
         params.shortread_qc_tool == "fastp" ? "fastp (Chen et al. 2018)." : "",
     ].join(' ').trim()
 
-
     def text_shortread_redundancy = [
         "Short-read reference-free metagenome coverage estimation was performed with Nonpareil (Rodriguez-R et al. 2018)."
     ].join(' ').trim()
@@ -294,11 +311,16 @@ def toolCitationText() {
     ].join(' ').trim()
 
     def text_shortreadhostremoval = [
-        "Host read removal was performed for short reads with Bowtie2 (Langmead and Salzberg 2012) and SAMtools (Danecek et al. 2021)."
+        "Host read removal was performed for short reads with:",
+        params.shortread_hostremoval_tool == "deacon" ? "Deacon (Constantinides et al. 2025)." : "",
+        params.shortread_hostremoval_tool == "bowtie2" ? "Bowtie2 (Langmead and Salzberg 2012) and SAMtools (Danecek et al. 2021)." : "",
+        params.shortread_hostremoval_tool == "hostile" ? "Hostile (Constantinides et al. 2023)." : "",
     ].join(' ').trim()
 
     def text_longreadhostremoval = [
-        "Host read removal was performed for long reads with minimap2 (Li et al. 2018) and SAMtools (Danecek et al. 2021)."
+        "Host read removal was performed for long reads with:",
+        params.longread_hostremoval_tool == "minimap2" ? "minimap2 (Li et al. 2018) and SAMtools (Danecek et al. 2021)." : "",
+        params.longread_hostremoval_tool == "hostile" ? "Hostile (Constantinides et al. 2023)." : "",
     ].join(' ').trim()
 
 
@@ -311,10 +333,12 @@ def toolCitationText() {
             params.run_malt       ? "MALT (Vågene et al. 2018) and MEGAN6 CE (Huson et al. 2016)," : "",
             params.run_diamond    ? "DIAMOND (Buchfink et al. 2015)," : "",
             params.run_centrifuge ? "Centrifuge (Kim et al. 2016)," : "",
+            params.run_centrifuger ? "Centrifuger (Song & Langmead 2023)," : "",
             params.run_kaiju      ? "Kaiju (Menzel et al. 2016)," : "",
             params.run_motus      ? "mOTUs (Ruscheweyh et al. 2022)," : "",
             params.run_ganon      ? "ganon (Piro et al. 2020)," : "",
             params.run_kmcp       ? "KMCP (Shen et al. 2023)," : "",
+            params.run_sourmash   ? "Sourmash (Irber et al. 2024)," : "",
             params.run_sylph      ? "sylph (Shaw et al. 2024),":"",
             params.run_melon      ? "melon (Chen et al. 2024)," : "",
             params.run_metacache  ? "MetaCache (Müller et al. 2017)," : "",
@@ -338,7 +362,7 @@ def toolCitationText() {
         params.perform_shortread_complexityfilter       ? text_shortreadcomplexity : "",
         params.perform_shortread_hostremoval            ? text_shortreadhostremoval : "",
         params.perform_longread_hostremoval             ? text_longreadhostremoval : "",
-        [params.run_bracken, params.run_kraken2, params.run_krakenuniq, params.run_metaphlan, params.run_malt, params.run_diamond, params.run_centrifuge, params.run_kaiju, params.run_motus, params.run_ganon, params.run_kmcp, params.run_sylph, params.run_melon, params.run_metacache].any() ?
+        [params.run_bracken, params.run_kraken2, params.run_krakenuniq, params.run_metaphlan, params.run_malt, params.run_diamond, params.run_centrifuge, params.run_centrifuger, params.run_kaiju, params.run_motus, params.run_ganon, params.run_kmcp, params.run_sourmash, params.run_sylph, params.run_melon, params.run_metacache].any() ?
             text_classification : "",
         params.run_krona                                ? text_visualisation : "",
         params.run_profile_standardisation              ? text_postprocessing : "",
@@ -376,11 +400,14 @@ def toolBibliographyText() {
     ].join(' ').trim()
 
     def text_shortreadhostremoval = [
-        "<li>Langmead, B., & Salzberg, S. L. (2012). Fast gapped-read alignment with Bowtie 2. Nature Methods, 9(4), 357–359. <a href=\"https://doi.org/10.1038/nmeth.1923\">10.1038/nmeth.1923</a></li>"
+        params.shortread_hostremoval_tool == "deacon" ? "<li>Constantinides, B., Less, J., & Crook, D. W. (2025). Deacon: fast sequence filtering and contaminant depletion. bioRxiv. <a href=\"https://doi.org/10.1101/2025.06.09.658732\">10.1101/2025.06.09.658732</a></li>" : "",
+        params.shortread_hostremoval_tool == "bowtie2" ? "<li>Langmead, B., & Salzberg, S. L. (2012). Fast gapped-read alignment with Bowtie 2. Nature Methods, 9(4), 357–359. <a href=\"https://doi.org/10.1038/nmeth.1923\">10.1038/nmeth.1923</a></li>" : "",
+        params.shortread_hostremoval_tool == "hostile" ? "<li>Constantinides, B., Hunt, M., Crook, D.W., 2023. Hostile: accurate decontamination of microbial host sequences. Bioinformatics 39. <a href=\"https://doi.org/10.1093/bioinformatics/btad728\">10.1093/bioinformatics/btad728</a></li>" : "",
     ].join(' ').trim()
 
     def text_longreadhostremoval = [
-        "<li>Li, H. (2018). Minimap2: pairwise alignment for nucleotide sequences. Bioinformatics , 34(18), 3094–3100. <a href=\"https://doi.org/10.1093/bioinformatics/bty191\">10.1093/bioinformatics/bty191</a></li>"
+        params.longread_hostremoval_tool == "minimap2" ? "Li, H. (2018). Minimap2: pairwise alignment for nucleotide sequences. Bioinformatics , 34(18), 3094–3100. <a href=\"https://doi.org/10.1093/bioinformatics/bty191\">10.1093/bioinformatics/bty191</a></li>" : "",
+        params.longread_hostremoval_tool == "hostile" ? "<li>Constantinides, B., Hunt, M., Crook, D.W., 2023. Hostile: accurate decontamination of microbial host sequences. Bioinformatics 39. <a href=\"https://doi.org/10.1093/bioinformatics/btad728\">10.1093/bioinformatics/btad728</a></li>" : "",
     ].join(' ').trim()
 
 
@@ -393,10 +420,12 @@ def toolBibliographyText() {
         params.run_malt ? "<li>Huson, D. H., Beier, S., Flade, I., Górska, A., El-Hadidi, M., Mitra, S., Ruscheweyh, H.-J., & Tappu, R. (2016). MEGAN Community Edition - Interactive Exploration and Analysis of Large-Scale Microbiome Sequencing Data. PLoS Computational Biology, 12(6), e1004957. <a href=\"https://doi.org/10.1371/journal.pcbi.1004957\">10.1371/journal.pcbi.1004957</a></li>" : "",
         params.run_diamond ? "<li>Buchfink, B., Xie, C., & Huson, D. H. (2015). Fast and sensitive protein alignment using DIAMOND. Nature Methods, 12(1), 59–60. <a href=\"https://doi.org/10.1038/nmeth.3176\">10.1038/nmeth.3176</a></li>" : "",
         params.run_centrifuge ? "<li>Kim, D., Song, L., Breitwieser, F. P., & Salzberg, S. L. (2016). Centrifuge: rapid and sensitive classification of metagenomic sequences. Genome Research, 26(12), 1721–1729.  <a href=\"https://doi.org/10.1101/gr.210641.116\">10.1101/gr.210641.116</a></li>" : "",
+        params.run_centrifuger ? "<li>Song, L. & Langmead B. (2023). Centrifuger: lossless compression of microbial genomes for efficient and accurate metagenomic sequence classification. Genome Biol.  2024 Apr 25;25(1):106. <a href=\"https://doi.org/10.1186/s13059-024-03244-4\">10.1186/s13059-024-03244-4</a></li>" : "",
         params.run_kaiju      ? "<li>Menzel, P., Ng, K. L., & Krogh, A. (2016). Fast and sensitive taxonomic classification for metagenomics with Kaiju. Nature Communications, 7, 11257. <a href=\"https://doi.org/10.1038/ncomms11257\">10.1038/ncomms11257</a></li>" : "",
         params.run_motus      ? "<li>Ruscheweyh, H.-J., Milanese, A., Paoli, L., Karcher, N., Clayssen, Q., Keller, M. I., Wirbel, J., Bork, P., Mende, D. R., Zeller, G., & Sunagawa, S. (2022). Cultivation-independent genomes greatly expand taxonomic-profiling capabilities of mOTUs across various environments. Microbiome, 10(1), 212. <a href=\"https://doi.org/10.1186/s40168-022-01410-z\">10.1186/s40168-022-01410-z</a></li>" : "",
         params.run_ganon      ? "<li>Piro, V. C., Dadi, T. H., Seiler, E., Reinert, K., & Renard, B. Y. (2020). Ganon: Precise metagenomics classification against large and up-to-date sets of reference sequences. Bioinformatics (Oxford, England), 36(Suppl_1), i12–i20. <a href=\"https://doi.org/10.1093/bioinformatics/btaa458\">10.1093/bioinformatics/btaa458</a></li>" : "",
         params.run_kmcp       ? "<li>Shen, W., Xiang, H., Huang, T., Tang, H., Peng, M., Cai, D., Hu, P., & Ren, H. (2023). KMCP: accurate metagenomic profiling of both prokaryotic and viral populations by pseudo-mapping. Bioinformatics (Oxford, England), 39(1). <a href=\"https://doi.org/10.1093/bioinformatics/btac845\">10.1093/bioinformatics/btac845</a></li>" : "",
+        params.run_sourmash  ? "<li>Irber, L., Pierce-Ward, N. T., Abuelanin, M., Alexander, H., Anant, A., Barve, K., Baumler, C., Botvinnik, O., Brooks, P., Dsouza, D., Gautier, L., Hera, M. R., Houts, H. E., Johnson, L. K., Klötzl, F., Koslicki, D., Lim, M., Lim, R., Nelson, B., Ogasawara, I., Reiter, T., Scott, C., Sjödin, A., Standage, D., Swamidass, S. J., Tiffany, C., Vemuri, P., Young, E., & Brown, C. T. (2024).sourmash v4: A multitool to quickly search, compare, and analyze genomic and metagenomic data sets. Journal of Open Source Software, 9(98), 6830. <a href=\"https://doi.org/10.21105/joss.06830\">10.21105/joss.06830</a></li>" : "",
         params.run_sylph      ? "<li>Shaw, J. & Yu, Y. W. (2024). Rapid species-level metagenome profiling and containment estimation with sylph. Nature Biotechnology. <a href=\"https://doi.org/10.1038/s41587-024-02412-y\">10.1038/s41587-024-02412-y</a></li>" : "",
         params.run_melon      ? "<li>Chen, X., Yin, X., Shi, X., Yan, W., Yang, Y., Liu, L., & Zhang, T. (2024). Melon: metagenomic long-read-based taxonomic identification and quantification using marker genes. Genome Biology, 25(1), 226. <a href=\"https://doi.org/10.1186/s13059-024-03363-y\">10.1186/s13059-024-03363-y</a></li>" : "",
         params.run_metacache  ? "<li>Müller, A., Hundt, C., Hildebrandt, A., Hankeln, T., & Schmidt, B. (2017). MetaCache: context-aware classification of metagenomic reads using minhashing. Bioinformatics, 33(23), 3740–3748. <a href=\"https://doi.org/10.1093/bioinformatics/btx520\">10.1093/bioinformatics/btx520</a></li>" : "",

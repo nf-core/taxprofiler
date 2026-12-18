@@ -3,6 +3,51 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v3.0.0dev - [dev]
+
+### `Added`
+
+- [#771](https://github.com/nf-core/taxprofiler/pull/771) Added sourmash as a new taxonomic classifier (added by @haris18s). Initial work was done by @vmikk in [#404](https://github.com/nf-core/taxprofiler/pull/404)
+- [#753](https://github.com/nf-core/taxprofiler/pull/753) Added centrifuger as a new taxonomic classifier (added by @haris18s)
+- [#712](https://github.com/nf-core/taxprofiler/pull/712) Added new read decontamination tool Hostile (by @jfy133, ❤️ @bede for upstream support)
+- [#757](https://github.com/nf-core/taxprofiler/pull/757) Added new read decontamination tool Deacon (by @sofstam)
+- [#759](https://github.com/nf-core/taxprofiler/pull/759) Updated to the nf-core template 4.0.3 (by @sofstam)
+- [#768](https://github.com/nf-core/taxprofiler/pull/768) Updated to the nf-core template 4.1.0 (by @sofstam)
+- [#769](https://github.com/nf-core/taxprofiler/pull/769) Add `manifest.diagram` to the pipeline config (by @ewels)
+- [#783](https://github.com/nf-core/taxprofiler/pull/783) Updated to nf-core pipeline template v4.2.1 (added by @Skitionek)
+
+### `Fixed`
+
+- [#767](https://github.com/nf-core/taxprofiler/pull/767) Fixed Nextflow strict syntax warnings in `main.nf` and local subworkflows (by @haris18s).
+- [#758](https://github.com/nf-core/taxprofiler/pull/758) Fixed Nextflow strict syntax warnings in modules (@sofstam in PR)
+- [#782](https://github.com/nf-core/taxprofiler/pull/782) Fixed empty `analysis_ready_fastqs/` after host removal with minimap2, hostile or deacon, and deacon outputs of runs from the same sample overwriting each other (by @stev004)
+
+### `Changed`
+
+- [#767](https://github.com/nf-core/taxprofiler/pull/767) Changed closures to use explicit destructured parameters for Nextflow strict syntax compliance (by @haris18s)
+- [#758](https://github.com/nf-core/taxprofiler/pull/758) Modules topic versions update (by @sofstam)
+- [#774](https://github.com/nf-core/taxprofiler/pull/774) Use ext.args2 for preload-size in KrakenUniq config (by@sofstam)
+
+### `Deprecated`
+
+### `Dependencies`
+
+| Tool           | Previous version | New version |
+| -------------- | ---------------- | ----------- |
+| AdapterRemoval | 2.3.2            | 2.3.4       |
+| Centrifuger    |                  | 1.1.2       |
+| deacon         |                  | 0.15.0      |
+| falco          | 1.2.1            | 1.2.5       |
+| hostile        |                  | 2.0.2       |
+| Kraken2        | 2.1.5            | 2.1.6       |
+| KrakenTools    | 1.2              | 1.2.1       |
+| malt           | 0.61             | 0.62        |
+| minimap2       | 2.29             | 2.30        |
+| MultiQC        | 1.34             | 1.35        |
+| samtools       | 1.23.1           | 1.24        |
+| sylph          | 0.7.0            | 0.9.0       |
+| sylphtax       | 1.2.0            | 1.9.0       |
+
 ## v2.0.1 - [2026-06-15]
 
 ### `Added`

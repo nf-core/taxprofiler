@@ -7,12 +7,6 @@
                 "bbduk/2612_ERR5766176_B.bbduk.log",
                 "bbduk/2612_ERR5766180.bbduk.log",
                 "bbduk/2613_ERR5766181.bbduk.log",
-                "bowtie2",
-                "bowtie2/align",
-                "bowtie2/align/2612_ERR5766176.bowtie2.log",
-                "bowtie2/align/2612_ERR5766176_B.bowtie2.log",
-                "bowtie2/align/2612_ERR5766180.bowtie2.log",
-                "bowtie2/align/2613_ERR5766181.bowtie2.log",
                 "bracken",
                 "bracken/bracken_db1_combined_reports.txt",
                 "bracken/db1",
@@ -35,6 +29,29 @@
                 "centrifuge/db3/2613_db3.centrifuge.results.txt",
                 "centrifuge/db3/2613_db3.centrifuge.txt",
                 "centrifuge/db3/2613_db3.centrifuge.unmapped.fastq.gz",
+                "centrifuger",
+                "centrifuger/centrifuger_db4_combined_reports.txt",
+                "centrifuger/db4",
+                "centrifuger/db4/2612_db4.centrifuger.classification.classified.fq.gz",
+                "centrifuger/db4/2612_db4.centrifuger.classification.tsv",
+                "centrifuger/db4/2612_db4.centrifuger.classification.unclassified.fq.gz",
+                "centrifuger/db4/2612_db4.centrifuger.report.tsv",
+                "centrifuger/db4/2613_db4.centrifuger.classification.classified.fq.gz",
+                "centrifuger/db4/2613_db4.centrifuger.classification.tsv",
+                "centrifuger/db4/2613_db4.centrifuger.classification.unclassified.fq.gz",
+                "centrifuger/db4/2613_db4.centrifuger.report.tsv",
+                "deacon",
+                "deacon/filter",
+                "deacon/filter/2612_ERR5766176.fq.gz",
+                "deacon/filter/2612_ERR5766176.json",
+                "deacon/filter/2612_ERR5766176_B.fq.gz",
+                "deacon/filter/2612_ERR5766176_B.json",
+                "deacon/filter/2612_ERR5766180.fq.gz",
+                "deacon/filter/2612_ERR5766180.json",
+                "deacon/filter/2613_ERR5766181.fq.gz",
+                "deacon/filter/2613_ERR5766181.json",
+                "deacon/filter/ERR3201952_ERR3201952.fq.gz",
+                "deacon/filter/ERR3201952_ERR3201952.json",
                 "diamond",
                 "diamond/db1",
                 "diamond/db1/2611_db1.diamond.log",
@@ -116,6 +133,10 @@
                 "ganon/db1/2613_db1.ganon.tre",
                 "ganon/db1/2613_db1.ganon_report.tre",
                 "ganon/ganon_db1_combined_reports.txt",
+                "gunzip",
+                "gunzip/2611_db1.sourmash.gather.csv",
+                "gunzip/2612_db1.sourmash.gather.csv",
+                "gunzip/2613_db1.sourmash.gather.csv",
                 "kaiju",
                 "kaiju/db5",
                 "kaiju/db5/2611_db5.kaiju.tsv",
@@ -164,6 +185,7 @@
                 "kraken2/kraken2_db2_combined_reports.txt",
                 "krona",
                 "krona/centrifuge_db3.html",
+                "krona/centrifuger_db4.html",
                 "krona/kaiju_db5.html",
                 "krona/kaiju_db6.html",
                 "krona/kaiju_db7.html",
@@ -175,8 +197,8 @@
                 "melon/db1/2614_db1/ERR3201952_dup.json",
                 "melon/db1/2614_db1/ERR3201952_dup.tsv",
                 "melon/db1/ERR3201952_db1",
-                "melon/db1/ERR3201952_db1/ERR3201952_ERR3201952.unmapped_other.json",
-                "melon/db1/ERR3201952_db1/ERR3201952_ERR3201952.unmapped_other.tsv",
+                "melon/db1/ERR3201952_db1/ERR3201952_ERR3201952.json",
+                "melon/db1/ERR3201952_db1/ERR3201952_ERR3201952.tsv",
                 "metacache",
                 "metacache/db1",
                 "metacache/db1/2614_db1.mapping.txt",
@@ -215,7 +237,6 @@
                 "multiqc/multiqc_data/bbduk-filtered-barplot_Bases.txt",
                 "multiqc/multiqc_data/bbduk-filtered-barplot_Reads.txt",
                 "multiqc/multiqc_data/bbduk.txt",
-                "multiqc/multiqc_data/bowtie2_se_plot.txt",
                 "multiqc/multiqc_data/bracken-top-n-plot_Class.txt",
                 "multiqc/multiqc_data/bracken-top-n-plot_Domain.txt",
                 "multiqc/multiqc_data/bracken-top-n-plot_Family.txt",
@@ -234,6 +255,8 @@
                 "multiqc/multiqc_data/centrifuge-top-n-plot_Phylum.txt",
                 "multiqc/multiqc_data/centrifuge-top-n-plot_Species.txt",
                 "multiqc/multiqc_data/centrifuge-top-n-plot_Unclassified.txt",
+                "multiqc/multiqc_data/deacon_sequences_removed_vs_kept_plot.txt",
+                "multiqc/multiqc_data/deacon_statistics_table.txt",
                 "multiqc/multiqc_data/diamond.txt",
                 "multiqc/multiqc_data/fastp-insert-size-plot.txt",
                 "multiqc/multiqc_data/fastp-seq-content-gc-plot_Merged_and_filtered.txt",
@@ -292,11 +315,12 @@
                 "multiqc/multiqc_data/metaphlan-top-n-plot_Species.txt",
                 "multiqc/multiqc_data/multiqc.log",
                 "multiqc/multiqc_data/multiqc.parquet",
-                "multiqc/multiqc_data/multiqc_bowtie2.txt",
                 "multiqc/multiqc_data/multiqc_bracken_bracken.txt",
                 "multiqc/multiqc_data/multiqc_centrifuge_centrifuge.txt",
                 "multiqc/multiqc_data/multiqc_citations.txt",
                 "multiqc/multiqc_data/multiqc_data.json",
+                "multiqc/multiqc_data/multiqc_deacon.txt",
+                "multiqc/multiqc_data/multiqc_deacon_deacon-1.txt",
                 "multiqc/multiqc_data/multiqc_fastp.txt",
                 "multiqc/multiqc_data/multiqc_fastqc.txt",
                 "multiqc/multiqc_data/multiqc_fastqc_fastqc-1.txt",
@@ -306,9 +330,9 @@
                 "multiqc/multiqc_data/multiqc_metaphlan.txt",
                 "multiqc/multiqc_data/multiqc_nanoq.txt",
                 "multiqc/multiqc_data/multiqc_nonpareil.txt",
-                "multiqc/multiqc_data/multiqc_samtools_stats.txt",
                 "multiqc/multiqc_data/multiqc_software_versions.txt",
                 "multiqc/multiqc_data/multiqc_sources.txt",
+                "multiqc/multiqc_data/multiqc_sourmash_gather.txt",
                 "multiqc/multiqc_data/nanoq_plot_length_plot.txt",
                 "multiqc/multiqc_data/nanoq_plot_quality_plot.txt",
                 "multiqc/multiqc_data/nanoq_table.txt",
@@ -320,16 +344,13 @@
                 "multiqc/multiqc_data/porechop-middlesplit-barplot.txt",
                 "multiqc/multiqc_data/porechop-starttrim-barplot.txt",
                 "multiqc/multiqc_data/porechop_porechop_abi.txt",
-                "multiqc/multiqc_data/samtools-stats-dp.txt",
-                "multiqc/multiqc_data/samtools_alignment_plot.txt",
+                "multiqc/multiqc_data/sourmash-gather-top-plot.txt",
                 "multiqc/multiqc_plots",
                 "multiqc/multiqc_plots/pdf",
                 "multiqc/multiqc_plots/pdf/bbduk-filtered-barplot_Bases-cnt.pdf",
                 "multiqc/multiqc_plots/pdf/bbduk-filtered-barplot_Bases-pct.pdf",
                 "multiqc/multiqc_plots/pdf/bbduk-filtered-barplot_Reads-cnt.pdf",
                 "multiqc/multiqc_plots/pdf/bbduk-filtered-barplot_Reads-pct.pdf",
-                "multiqc/multiqc_plots/pdf/bowtie2_se_plot-cnt.pdf",
-                "multiqc/multiqc_plots/pdf/bowtie2_se_plot-pct.pdf",
                 "multiqc/multiqc_plots/pdf/bracken-top-n-plot_Class-cnt.pdf",
                 "multiqc/multiqc_plots/pdf/bracken-top-n-plot_Class-pct.pdf",
                 "multiqc/multiqc_plots/pdf/bracken-top-n-plot_Domain-cnt.pdf",
@@ -366,6 +387,9 @@
                 "multiqc/multiqc_plots/pdf/centrifuge-top-n-plot_Species-pct.pdf",
                 "multiqc/multiqc_plots/pdf/centrifuge-top-n-plot_Unclassified-cnt.pdf",
                 "multiqc/multiqc_plots/pdf/centrifuge-top-n-plot_Unclassified-pct.pdf",
+                "multiqc/multiqc_plots/pdf/deacon_sequences_removed_vs_kept_plot-cnt.pdf",
+                "multiqc/multiqc_plots/pdf/deacon_sequences_removed_vs_kept_plot-pct.pdf",
+                "multiqc/multiqc_plots/pdf/deacon_statistics_table.pdf",
                 "multiqc/multiqc_plots/pdf/fastp-insert-size-plot.pdf",
                 "multiqc/multiqc_plots/pdf/fastp-seq-content-gc-plot_Merged_and_filtered.pdf",
                 "multiqc/multiqc_plots/pdf/fastp-seq-content-gc-plot_Read_1_After_filtering.pdf",
@@ -448,16 +472,12 @@
                 "multiqc/multiqc_plots/pdf/porechop-middlesplit-barplot-pct.pdf",
                 "multiqc/multiqc_plots/pdf/porechop-starttrim-barplot-cnt.pdf",
                 "multiqc/multiqc_plots/pdf/porechop-starttrim-barplot-pct.pdf",
-                "multiqc/multiqc_plots/pdf/samtools-stats-dp.pdf",
-                "multiqc/multiqc_plots/pdf/samtools_alignment_plot-cnt.pdf",
-                "multiqc/multiqc_plots/pdf/samtools_alignment_plot-pct.pdf",
+                "multiqc/multiqc_plots/pdf/sourmash-gather-top-plot.pdf",
                 "multiqc/multiqc_plots/png",
                 "multiqc/multiqc_plots/png/bbduk-filtered-barplot_Bases-cnt.png",
                 "multiqc/multiqc_plots/png/bbduk-filtered-barplot_Bases-pct.png",
                 "multiqc/multiqc_plots/png/bbduk-filtered-barplot_Reads-cnt.png",
                 "multiqc/multiqc_plots/png/bbduk-filtered-barplot_Reads-pct.png",
-                "multiqc/multiqc_plots/png/bowtie2_se_plot-cnt.png",
-                "multiqc/multiqc_plots/png/bowtie2_se_plot-pct.png",
                 "multiqc/multiqc_plots/png/bracken-top-n-plot_Class-cnt.png",
                 "multiqc/multiqc_plots/png/bracken-top-n-plot_Class-pct.png",
                 "multiqc/multiqc_plots/png/bracken-top-n-plot_Domain-cnt.png",
@@ -494,6 +514,9 @@
                 "multiqc/multiqc_plots/png/centrifuge-top-n-plot_Species-pct.png",
                 "multiqc/multiqc_plots/png/centrifuge-top-n-plot_Unclassified-cnt.png",
                 "multiqc/multiqc_plots/png/centrifuge-top-n-plot_Unclassified-pct.png",
+                "multiqc/multiqc_plots/png/deacon_sequences_removed_vs_kept_plot-cnt.png",
+                "multiqc/multiqc_plots/png/deacon_sequences_removed_vs_kept_plot-pct.png",
+                "multiqc/multiqc_plots/png/deacon_statistics_table.png",
                 "multiqc/multiqc_plots/png/fastp-insert-size-plot.png",
                 "multiqc/multiqc_plots/png/fastp-seq-content-gc-plot_Merged_and_filtered.png",
                 "multiqc/multiqc_plots/png/fastp-seq-content-gc-plot_Read_1_After_filtering.png",
@@ -576,16 +599,12 @@
                 "multiqc/multiqc_plots/png/porechop-middlesplit-barplot-pct.png",
                 "multiqc/multiqc_plots/png/porechop-starttrim-barplot-cnt.png",
                 "multiqc/multiqc_plots/png/porechop-starttrim-barplot-pct.png",
-                "multiqc/multiqc_plots/png/samtools-stats-dp.png",
-                "multiqc/multiqc_plots/png/samtools_alignment_plot-cnt.png",
-                "multiqc/multiqc_plots/png/samtools_alignment_plot-pct.png",
+                "multiqc/multiqc_plots/png/sourmash-gather-top-plot.png",
                 "multiqc/multiqc_plots/svg",
                 "multiqc/multiqc_plots/svg/bbduk-filtered-barplot_Bases-cnt.svg",
                 "multiqc/multiqc_plots/svg/bbduk-filtered-barplot_Bases-pct.svg",
                 "multiqc/multiqc_plots/svg/bbduk-filtered-barplot_Reads-cnt.svg",
                 "multiqc/multiqc_plots/svg/bbduk-filtered-barplot_Reads-pct.svg",
-                "multiqc/multiqc_plots/svg/bowtie2_se_plot-cnt.svg",
-                "multiqc/multiqc_plots/svg/bowtie2_se_plot-pct.svg",
                 "multiqc/multiqc_plots/svg/bracken-top-n-plot_Class-cnt.svg",
                 "multiqc/multiqc_plots/svg/bracken-top-n-plot_Class-pct.svg",
                 "multiqc/multiqc_plots/svg/bracken-top-n-plot_Domain-cnt.svg",
@@ -622,6 +641,9 @@
                 "multiqc/multiqc_plots/svg/centrifuge-top-n-plot_Species-pct.svg",
                 "multiqc/multiqc_plots/svg/centrifuge-top-n-plot_Unclassified-cnt.svg",
                 "multiqc/multiqc_plots/svg/centrifuge-top-n-plot_Unclassified-pct.svg",
+                "multiqc/multiqc_plots/svg/deacon_sequences_removed_vs_kept_plot-cnt.svg",
+                "multiqc/multiqc_plots/svg/deacon_sequences_removed_vs_kept_plot-pct.svg",
+                "multiqc/multiqc_plots/svg/deacon_statistics_table.svg",
                 "multiqc/multiqc_plots/svg/fastp-insert-size-plot.svg",
                 "multiqc/multiqc_plots/svg/fastp-seq-content-gc-plot_Merged_and_filtered.svg",
                 "multiqc/multiqc_plots/svg/fastp-seq-content-gc-plot_Read_1_After_filtering.svg",
@@ -704,9 +726,7 @@
                 "multiqc/multiqc_plots/svg/porechop-middlesplit-barplot-pct.svg",
                 "multiqc/multiqc_plots/svg/porechop-starttrim-barplot-cnt.svg",
                 "multiqc/multiqc_plots/svg/porechop-starttrim-barplot-pct.svg",
-                "multiqc/multiqc_plots/svg/samtools-stats-dp.svg",
-                "multiqc/multiqc_plots/svg/samtools_alignment_plot-cnt.svg",
-                "multiqc/multiqc_plots/svg/samtools_alignment_plot-pct.svg",
+                "multiqc/multiqc_plots/svg/sourmash-gather-top-plot.svg",
                 "multiqc/multiqc_report.html",
                 "nanoq",
                 "nanoq/ERR3201952_ERR3201952_filtered.stats",
@@ -740,13 +760,29 @@
                 "pipeline_info/nf_core_taxprofiler_software_mqc_versions.yml",
                 "porechop_abi",
                 "porechop_abi/ERR3201952_ERR3201952_porechop_abi.log",
-                "samtools",
-                "samtools/stats",
-                "samtools/stats/2612_ERR5766176.stats",
-                "samtools/stats/2612_ERR5766176_B.stats",
-                "samtools/stats/2612_ERR5766180.stats",
-                "samtools/stats/2613_ERR5766181.stats",
-                "samtools/stats/ERR3201952_ERR3201952.stats",
+                "sourmash",
+                "sourmash/db1",
+                "sourmash/db1/2611_db1.sourmash.gather.csv.gz",
+                "sourmash/db1/2611_db1.sourmash.gather.with-lineages.csv.gz",
+                "sourmash/db1/2611_db1.sourmash.gather_matches.sig.zip",
+                "sourmash/db1/2611_db1.sourmash.gather_prefetch.csv.gz",
+                "sourmash/db1/2611_db1.sourmash.gather_prefetch.sig.zip",
+                "sourmash/db1/2611_db1.sourmash.gather_unassigned.sig.zip",
+                "sourmash/db1/2611_db1.sourmash.sketch.sig",
+                "sourmash/db1/2612_db1.sourmash.gather.csv.gz",
+                "sourmash/db1/2612_db1.sourmash.gather.with-lineages.csv.gz",
+                "sourmash/db1/2612_db1.sourmash.gather_matches.sig.zip",
+                "sourmash/db1/2612_db1.sourmash.gather_prefetch.csv.gz",
+                "sourmash/db1/2612_db1.sourmash.gather_prefetch.sig.zip",
+                "sourmash/db1/2612_db1.sourmash.gather_unassigned.sig.zip",
+                "sourmash/db1/2612_db1.sourmash.sketch.sig",
+                "sourmash/db1/2613_db1.sourmash.gather.csv.gz",
+                "sourmash/db1/2613_db1.sourmash.gather.with-lineages.csv.gz",
+                "sourmash/db1/2613_db1.sourmash.gather_matches.sig.zip",
+                "sourmash/db1/2613_db1.sourmash.gather_prefetch.csv.gz",
+                "sourmash/db1/2613_db1.sourmash.gather_prefetch.sig.zip",
+                "sourmash/db1/2613_db1.sourmash.gather_unassigned.sig.zip",
+                "sourmash/db1/2613_db1.sourmash.sketch.sig",
                 "sylph",
                 "sylph/db1",
                 "sylph/db1/2612_db1.sylph.tsv",
@@ -772,16 +808,17 @@
                 "taxpasta/metaphlan_metaphlan4.tsv"
             ]
         ],
-        "timestamp": "2026-06-05T23:04:29.086644",
+        "timestamp": "2026-12-18T11:13:26.985759739",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "krona": {
         "content": [
             [
                 "centrifuge_db3.html exists: true",
+                "centrifuger_db4.html exists: true",
                 "kaiju_db5.html exists: true",
                 "kaiju_db6.html exists: true",
                 "kaiju_db7.html exists: true",
@@ -789,25 +826,46 @@
                 "kraken2_db2.html exists: true"
             ]
         ],
-        "timestamp": "2026-04-14T15:11:54.802232839",
-        "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
-        }
-    },
-    "bowtie2": {
-        "content": [
-            [
-                "2612_ERR5766176.bowtie2.log:md5,9ecf931cf545c9f4777dd4586dd883d2",
-                "2612_ERR5766176_B.bowtie2.log:md5,9ecf931cf545c9f4777dd4586dd883d2",
-                "2612_ERR5766180.bowtie2.log:md5,a7487ce9c549a7f8fb5694fd0889f929",
-                "2613_ERR5766181.bowtie2.log:md5,6cb148fdf3840de7a8a1f5315847817b"
-            ]
-        ],
-        "timestamp": "2026-06-05T23:04:29.23861",
+        "timestamp": "2026-12-18T11:13:36.866981437",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
+        }
+    },
+    "deacon": {
+        "content": [
+            "2612_ERR5766176.fq.gz contains string '@ERR5766176': [@ERR5766176.244998 M00380:230:000000000-C5D55:1:1115:16122:3267/1 merged_144_0]",
+            "2613_ERR5766181.fq.gz contains string '@ERR5766181': [@ERR5766181.305906 M00380:230:000000000-C5D55:1:2102:8988:6944/1 merged_151_1]",
+            "ERR3201952_ERR3201952.fq.gz contains string '@ERR3201952': [@ERR3201952.882919 f9cedf1c-13d5-45f5-889a-260995589f92/1]",
+            [
+                "2612_ERR5766176.json contains string 'version': true",
+                "2612_ERR5766176_B.json contains string 'version': true",
+                "2612_ERR5766180.json contains string 'version': true",
+                "2613_ERR5766181.json contains string 'version': true",
+                "ERR3201952_ERR3201952.json contains string 'version': true"
+            ]
+        ],
+        "timestamp": "2026-12-18T11:13:30.955587302",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
+        }
+    },
+    "centrifuger": {
+        "content": [
+            [
+                "2612_db4.centrifuger.classification.tsv contains string '9606': true",
+                "2613_db4.centrifuger.classification.tsv contains string '9606': true"
+            ],
+            [
+                "2612_db4.centrifuger.report.tsv contains string 'Homo_sapiens': true",
+                "2613_db4.centrifuger.report.tsv contains string 'Homo_sapiens': true"
+            ]
+        ],
+        "timestamp": "2026-12-18T11:13:27.965586145",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "nanoq": {
@@ -816,35 +874,31 @@
                 "ERR3201952_ERR3201952_filtered.stats:md5,70a916aef496e0335a3125ed3c1397a9"
             ]
         ],
-        "timestamp": "2026-06-05T23:04:38.443304",
+        "timestamp": "2026-12-18T11:13:36.987953494",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "samtools": {
         "content": [
             [
-                "2612_ERR5766176.stats:md5,14ac2eb1b383e7f9be7514ebd1a39b0f",
-                "2612_ERR5766176_B.stats:md5,f1ab2d05e62dcafe2ac865318b6ef6bf",
-                "2612_ERR5766180.stats:md5,73eb6b8421a3c094a3bbb6667035bf10",
-                "2613_ERR5766181.stats:md5,d082f298244d082f095c1febb4c51ce4",
-                "ERR3201952_ERR3201952.stats:md5,4b27072b8c9224f1eefece14d3977d27"
+
             ]
         ],
-        "timestamp": "2026-06-05T23:04:38.648172",
+        "timestamp": "2026-12-18T11:13:37.101350703",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "taxpasta": {
         "content": [
             "bracken_db1.tsv contains string '9606': true",
             "centrifuge_db3.tsv contains string '131567': true",
-            "diamond_db1.tsv contains string '8058': false",
+            "diamond_db1.tsv contains string '8807': true",
             "diamond_db2.tsv contains string 'taxonomy_id': true",
-            "diamond_db3.tsv contains string '8058': false",
+            "diamond_db3.tsv contains string '8807': true",
             "ganon_db1.tsv contains string 'taxonomy_id': true",
             "kaiju_db5.tsv contains string '10239': true",
             "kaiju_db6.tsv contains string '10239': true",
@@ -855,10 +909,10 @@
             "metaphlan_metaphlan3.tsv contains string 'taxonomy_id': true",
             "metaphlan_metaphlan4.tsv contains string '1239': true"
         ],
-        "timestamp": "2026-04-14T15:11:55.159858318",
+        "timestamp": "2026-12-18T11:13:37.141778488",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "bbduk": {
@@ -870,10 +924,10 @@
                 "2613_ERR5766181.bbduk.log contains string:true"
             ]
         ],
-        "timestamp": "2026-04-14T15:11:49.531307621",
+        "timestamp": "2026-12-18T11:13:27.032902518",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "ganon": {
@@ -901,19 +955,19 @@
                 "2611_db1.ganon.rep:md5,b1be294d015636784dd66dbc7f3f0f47",
                 "2611_db1.ganon.tre:md5,79312ad176987ab97efe79274f9d03f2",
                 "2611_db1.ganon_report.tre:md5,79312ad176987ab97efe79274f9d03f2",
-                "2612_db1.ganon.rep:md5,317abc9555fe15a76ccf21624f2bdf86",
-                "2612_db1.ganon.tre:md5,000eb2b555a822af4e811e777dca64cb",
-                "2612_db1.ganon_report.tre:md5,e2eddd80a235dfc46d0a0a73d113d869",
-                "2613_db1.ganon.rep:md5,b7022ac3a8694b0fcb167f7f93d1ceca",
-                "2613_db1.ganon.tre:md5,e3c066281504f20484a13d77155731b3",
-                "2613_db1.ganon_report.tre:md5,b8daad0c4a3d6f9b3458c058bf35d77c",
-                "ganon_db1_combined_reports.txt:md5,86682b88f5ae31e1754b51fcdfc4bc2a"
+                "2612_db1.ganon.rep:md5,acdddd2cfa7df4d40472b536ed62de4e",
+                "2612_db1.ganon.tre:md5,84170db00c6742caf9e7fd00ed1291bf",
+                "2612_db1.ganon_report.tre:md5,1837094643762cfb9ac76adaabd1c5b7",
+                "2613_db1.ganon.rep:md5,40acd044d47caaeff8b523e8d12e26d6",
+                "2613_db1.ganon.tre:md5,85c8a55da8034a0f651a4db5b8b1117b",
+                "2613_db1.ganon_report.tre:md5,b799d025fd33a58f67a55282bf778092",
+                "ganon_db1_combined_reports.txt:md5,466f4222fb437e7e94a8180f3bc2f768"
             ]
         ],
-        "timestamp": "2026-04-14T15:11:50.031277447",
+        "timestamp": "2026-12-18T11:13:31.131574168",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "metacache": {
@@ -923,10 +977,10 @@
                 "ERR3201952_db1.mapping.txt contains string 'Penicillium roqueforti': true"
             ]
         ],
-        "timestamp": "2026-04-14T15:11:54.83090624",
+        "timestamp": "2026-12-18T11:13:36.896471266",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "kaiju": {
@@ -955,10 +1009,10 @@
             "ERR3201952_db7.kaiju.tsv contains string 'ERR3201952.1159044': true",
             "kaiju_db7_combined_reports.txt contains string '10239': true"
         ],
-        "timestamp": "2026-04-14T15:11:50.401036796",
+        "timestamp": "2026-12-18T11:13:31.574089184",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "bracken": {
@@ -973,10 +1027,10 @@
                 "2613_db1.bracken.tsv:md5,751961958ba36955dc0867e314d9da8b"
             ]
         ],
-        "timestamp": "2026-06-05T23:04:29.337455",
+        "timestamp": "2026-12-18T11:13:27.052496952",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "diamond": {
@@ -1004,10 +1058,10 @@
             "2614_db3.diamond.tsv contains string 'ERR3201952.882919': true",
             "ERR3201952_db3.diamond.tsv contains string 'ERR3201952.882919': true"
         ],
-        "timestamp": "2026-04-14T15:11:49.964408307",
+        "timestamp": "2026-12-18T11:13:31.020534959",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "metaphlan": {
@@ -1039,40 +1093,40 @@
             "metaphlan_metaphlan3_combined_reports.txt contains string 'UNCLASSIFIED': true",
             "metaphlan_metaphlan4_combined_reports.txt contains string 't__SGB4933_group': true",
             [
-                
+
             ]
         ],
-        "timestamp": "2026-04-15T09:05:52.024752635",
+        "timestamp": "2026-12-18T11:13:36.93746804",
         "meta": {
-            "nf-test": "0.9.2",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "porechop_abi": {
         "content": [
             "ERR3201952_ERR3201952_porechop_abi.log contains string 'Looking for known adapter': true"
         ],
-        "timestamp": "2026-04-14T15:11:55.048796048",
+        "timestamp": "2026-12-18T11:13:37.075613407",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "sylph": {
         "content": [
             "sylph_db1_combined_reports.tsv contains string 'Penicillium roqueforti': true",
             [
-                "2612_db1.sylph.tsv:md5,a84853a9ea0e88e62f3caa13f28ef945",
-                "2612_db1.sylphmpa:md5,a0832fc0d249a96e5c22afaa63e0bba8",
-                "2613_db1.sylph.tsv:md5,609a51bbcbbfe48ad780d0dadd1105e4",
-                "2613_db1.sylphmpa:md5,253491defa87230970e890256dc0cb02",
-                "ERR3201952_db1.sylph.tsv:md5,d41d8cd98f00b204e9800998ecf8427e"
+                "2612_db1.sylph.tsv:md5,80db0c6e25f800e6129a9b59aeb361b1",
+                "2612_db1.sylphmpa:md5,33e0165aad05e43490465b0a1101dd46",
+                "2613_db1.sylph.tsv:md5,f00295870caab44987c75b1f04c18874",
+                "2613_db1.sylphmpa:md5,5acbaa592324709027574d43a66af8cc",
+                "ERR3201952_db1.sylph.tsv:md5,a6fed46148a3614a3516c0c26919180f"
             ]
         ],
-        "timestamp": "2026-04-14T15:11:55.217101911",
+        "timestamp": "2026-12-18T11:13:37.168941919",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "kraken2": {
@@ -1089,13 +1143,13 @@
             "kraken2_db1-bracken_combined_reports.txt contains string 'Saccharomyces cerevisiae S288C': true",
             "kraken2_db2_combined_reports.txt contains string 'Saccharomyces cerevisiae S288C': true",
             [
-                
+
             ]
         ],
-        "timestamp": "2026-04-15T11:26:43.013855166",
+        "timestamp": "2026-12-18T11:13:36.826626335",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "-profile test": {
@@ -1104,25 +1158,29 @@
                 "BBMAP_BBDUK": {
                     "bbmap": 39.18
                 },
-                "BOWTIE2_ALIGN": {
-                    "bowtie2": "2.5.4",
-                    "pigz": 2.8,
-                    "samtools": 1.21
-                },
-                "BOWTIE2_BUILD": {
-                    "bowtie2": "2.5.4"
-                },
                 "BRACKEN_BRACKEN": {
                     "bracken": "3.0.1"
                 },
                 "BRACKEN_COMBINEBRACKENOUTPUTS": {
-                    "combine_bracken_output": 2.9
+                    "combine_bracken_outputs": "3.0.1"
+                },
+                "CENTRIFUGER_CENTRIFUGER": {
+                    "centrifuger": "1.1.2-r329"
+                },
+                "CENTRIFUGER_QUANTIFICATION": {
+                    "centrifuger": "1.1.2-r329"
                 },
                 "CENTRIFUGE_CENTRIFUGE": {
                     "centrifuge": "1.0.4"
                 },
                 "CENTRIFUGE_KREPORT": {
                     "centrifuge": "1.0.4"
+                },
+                "DEACON_FILTER": {
+                    "deacon": "0.15.0"
+                },
+                "DEACON_INDEX": {
+                    "deacon": "0.15.0"
                 },
                 "DIAMOND_BLASTX": {
                     "diamond": "2.2.1"
@@ -1148,6 +1206,9 @@
                 "GANON_TABLE": {
                     "ganon": "2.1.0"
                 },
+                "GUNZIP": {
+                    "gunzip": 1.13
+                },
                 "KAIJU_KAIJU": {
                     "kaiju": "1.10.0"
                 },
@@ -1167,22 +1228,26 @@
                     "kmcp": "0.9.4"
                 },
                 "KRAKEN2_KRAKEN2": {
-                    "kraken2": "2.1.5",
+                    "kraken2": "2.1.6",
                     "pigz": 2.8
                 },
                 "KRAKENTOOLS_COMBINEKREPORTS_CENTRIFUGE": {
-                    "combine_kreports.py": 1.2
+                    "krakentools": "1.2.1"
+                },
+                "KRAKENTOOLS_COMBINEKREPORTS_CENTRIFUGER": {
+                    "krakentools": "1.2.1"
                 },
                 "KRAKENTOOLS_COMBINEKREPORTS_KRAKEN": {
-                    "combine_kreports.py": 1.2
+                    "krakentools": "1.2.1"
                 },
                 "KRAKENTOOLS_KREPORT2KRONA": {
-                    "kreport2krona.py": 1.2
+                    "krakentools": "1.2.1"
                 },
                 "KRONA_KTIMPORTTEXT": {
                     "krona": "2.8.1"
                 },
                 "MELON": {
+                    "diamond": "2.1.10",
                     "melon": "0.2.5"
                 },
                 "MERGE_RUNS": {
@@ -1197,18 +1262,11 @@
                 "METAPHLAN_METAPHLAN": {
                     "metaphlan": "4.1.1"
                 },
-                "MINIMAP2_ALIGN": {
-                    "minimap2": "2.29-r1283",
-                    "samtools": 1.21
-                },
-                "MINIMAP2_INDEX": {
-                    "minimap2": "2.29-r1283"
-                },
                 "NANOQ": {
                     "nanoq": "0.10.0"
                 },
                 "NONPAREIL_CURVE": {
-                    "nonpareil": "3.5.3"
+                    "Nonpareil": "3.5.3"
                 },
                 "NONPAREIL_NONPAREIL": {
                     "nonpareil": "3.5.5"
@@ -1217,31 +1275,28 @@
                     "nonpareil": "3.5.5"
                 },
                 "NONPAREIL_SET": {
-                    "nonpareil": "3.5.3"
+                    "Nonpareil": "3.5.3"
                 },
                 "PORECHOP_ABI": {
                     "porechop_abi": "0.5.0"
                 },
-                "SAMTOOLS_FASTQ": {
-                    "samtools": "1.22.1"
+                "SOURMASH_GATHER": {
+                    "sourmash": "4.9.4"
                 },
-                "SAMTOOLS_INDEX": {
-                    "samtools": "1.22.1"
+                "SOURMASH_SKETCH": {
+                    "sourmash": "4.9.4"
                 },
-                "SAMTOOLS_STATS": {
-                    "samtools": "1.22.1"
-                },
-                "SAMTOOLS_VIEW": {
-                    "samtools": "1.22.1"
+                "SOURMASH_TAXANNOTATE": {
+                    "sourmash": "4.9.4"
                 },
                 "SYLPHTAX_MERGE": {
-                    "sylph-tax": "1.2.0"
+                    "sylph-tax": "1.9.0"
                 },
                 "SYLPHTAX_TAXPROF": {
-                    "sylph-tax": "1.2.0"
+                    "sylph-tax": "1.9.0"
                 },
                 "SYLPH_PROFILE": {
-                    "sylph": "0.7.0"
+                    "sylph": "0.9.0"
                 },
                 "TAXPASTA_MERGE": {
                     "taxpasta": "0.7.0"
@@ -1250,14 +1305,14 @@
                     "untar": 1.34
                 },
                 "Workflow": {
-                    "nf-core/taxprofiler": "v2.0.1"
+                    "nf-core/taxprofiler": "v3.0.0"
                 }
             }
         ],
-        "timestamp": "2026-06-05T23:04:28.951156",
+        "timestamp": "2026-12-18T11:13:26.957042563",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "centrifuge": {
@@ -1275,10 +1330,10 @@
                 "2613_db3.centrifuge.txt contains string 'Homo sapiens': true"
             ]
         ],
-        "timestamp": "2026-04-14T15:11:49.909035301",
+        "timestamp": "2026-12-18T11:13:27.44848913",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "nonpareil": {
@@ -1315,10 +1370,55 @@
             "File nonpareil_all_samples.pdf exists:  true",
             "nonpareil_all_samples.tsv contains string 'diversity': true"
         ],
-        "timestamp": "2026-04-14T15:11:55.01402829",
+        "timestamp": "2026-12-18T11:13:37.045565945",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
+        }
+    },
+    "sourmash": {
+        "content": [
+            [
+                "2611_db1.sourmash.sketch.sig",
+                "2612_db1.sourmash.sketch.sig",
+                "2613_db1.sourmash.sketch.sig"
+            ],
+            [
+                "2611_db1.sourmash.gather.csv.gz contains string: true",
+                "2612_db1.sourmash.gather.csv.gz contains string: true",
+                "2613_db1.sourmash.gather.csv.gz contains string: true"
+            ],
+            [
+                "2611_db1.sourmash.gather.with-lineages.csv.gz contains string: true",
+                "2612_db1.sourmash.gather.with-lineages.csv.gz contains string: true",
+                "2613_db1.sourmash.gather.with-lineages.csv.gz contains string: true"
+            ],
+            [
+                "2611_db1.sourmash.gather_prefetch.csv.gz contains string: true",
+                "2612_db1.sourmash.gather_prefetch.csv.gz contains string: true",
+                "2613_db1.sourmash.gather_prefetch.csv.gz contains string: true"
+            ],
+            "2612_db1.sourmash.gather.with-lineages.csv.gz contains both species: true",
+            [
+                "2611_db1.sourmash.gather_matches.sig.zip",
+                "2612_db1.sourmash.gather_matches.sig.zip",
+                "2613_db1.sourmash.gather_matches.sig.zip"
+            ],
+            [
+                "2611_db1.sourmash.gather_prefetch.sig.zip",
+                "2612_db1.sourmash.gather_prefetch.sig.zip",
+                "2613_db1.sourmash.gather_prefetch.sig.zip"
+            ],
+            [
+                "2611_db1.sourmash.gather_unassigned.sig.zip",
+                "2612_db1.sourmash.gather_unassigned.sig.zip",
+                "2613_db1.sourmash.gather_unassigned.sig.zip"
+            ]
+        ],
+        "timestamp": "2026-12-18T11:13:37.223383829",
+        "meta": {
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "melon": {
@@ -1326,28 +1426,28 @@
             [
                 "ERR3201952_dup.json:md5,293a437efc4be9d8b34fa05acb292828",
                 "ERR3201952_dup.tsv:md5,2f4e7a4cb46beff1c7059471a9ce0799",
-                "ERR3201952_ERR3201952.unmapped_other.json:md5,293a437efc4be9d8b34fa05acb292828",
-                "ERR3201952_ERR3201952.unmapped_other.tsv:md5,2f4e7a4cb46beff1c7059471a9ce0799"
+                "ERR3201952_ERR3201952.json:md5,293a437efc4be9d8b34fa05acb292828",
+                "ERR3201952_ERR3201952.tsv:md5,2f4e7a4cb46beff1c7059471a9ce0799"
             ]
         ],
-        "timestamp": "2026-06-05T23:04:38.023364",
+        "timestamp": "2026-12-18T11:13:36.961623976",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "kmcp": {
         "content": [
             [
                 "2611_db1.kmcp.profile:md5,8b50fa20b6e60078b4e82ee56ad9a687",
-                "2612_db1.kmcp.profile:md5,59d06b55c1df0739e92ab6d8ce23cd83",
+                "2612_db1.kmcp.profile:md5,adccff1bfb40fc6fda6043461774eacd",
                 "2613_db1.kmcp.profile:md5,3d8c1e51679639d6011e3cb9b679485b"
             ]
         ],
-        "timestamp": "2026-06-05T23:04:30.734205",
+        "timestamp": "2026-12-18T11:13:31.602151351",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "fastp": {
@@ -1365,10 +1465,10 @@
                 "2613_ERR5766181.fastp.log contains string 'Detecting adapter sequence': true"
             ]
         ],
-        "timestamp": "2026-04-15T11:26:06.102980408",
+        "timestamp": "2026-12-18T11:13:31.081520479",
         "meta": {
-            "nf-test": "0.9.3",
-            "nextflow": "25.10.4"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     }
 }

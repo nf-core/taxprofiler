@@ -67,15 +67,26 @@ workflow TAXPROFILER {
     adapterlist = params.shortread_qc_adapterlist ? file(params.shortread_qc_adapterlist) : []
     custom_adapters = params.longread_qc_adapterlist ? file(params.longread_qc_adapterlist, checkIfExists: true) : []
 
-    if (params.hostremoval_reference) {
+    // Manual host removal
+    if (params.shortread_hostremoval_tool == 'bowtie2' || params.longread_hostremoval_tool == 'minimap2' || params.shortread_hostremoval_tool == 'deacon' || params.longread_hostremoval_tool == 'deacon') {
         ch_reference = file(params.hostremoval_reference)
     }
+    // Dedicated tool host removal
+    else if (params.shortread_hostremoval_tool == 'hostile' && params.longread_hostremoval_tool == 'hostile') {
+        // Hostile does not accept references directly
+        ch_reference = channel.empty()
+    }
+    else {
+        error('[nf-core/taxprofiler] Invalid host removal parameters selected. Please select check host removal parameter inputs.')
+    }
+
     if (params.shortread_hostremoval_index) {
         ch_shortread_reference_index = channel.fromPath(params.shortread_hostremoval_index, checkIfExists: true).first().map { index -> [[], index] }
     }
     else {
         ch_shortread_reference_index = []
     }
+
     if (params.longread_hostremoval_index) {
         ch_longread_reference_index = channel.fromPath(params.longread_hostremoval_index, checkIfExists: true).first().map { index -> [[], index] }
     }
@@ -126,7 +137,6 @@ workflow TAXPROFILER {
 
     // Untar the databases
     UNTAR(ch_inputdb_untar)
-    ch_versions = ch_versions.mix(UNTAR.out.versions.first())
 
     // Spread out the untarred and shared databases
     ch_outputdb_from_untar = UNTAR.out.untar
@@ -150,7 +160,6 @@ workflow TAXPROFILER {
     if (!params.skip_preprocessing_qc) {
         if (params.preprocessing_qc_tool == 'falco') {
             FALCO(ch_input_for_fastqc)
-            ch_versions = ch_versions.mix(FALCO.out.versions.first())
         }
         else {
             FASTQC(ch_input_for_fastqc)
@@ -171,7 +180,7 @@ workflow TAXPROFILER {
     }
 
     if (params.perform_longread_qc) {
-        ch_longreads_preprocessed_nanopore = LONGREAD_PREPROCESSING(ch_input.nanopore, custom_adapters).reads.map { it -> [it[0], [it[1]]] }
+        ch_longreads_preprocessed_nanopore = LONGREAD_PREPROCESSING(ch_input.nanopore, custom_adapters).reads.map { meta, reads -> [meta,[reads]] }
         ch_versions = ch_versions.mix(LONGREAD_PREPROCESSING.out.versions)
     }
     else {
@@ -249,7 +258,6 @@ workflow TAXPROFILER {
             }
             .mix(ch_input.fasta_short, ch_input.fasta_long)
 
-        ch_versions = ch_versions.mix(MERGE_RUNS.out.versions)
     }
     else {
         ch_reads_runmerged = ch_shortreads_hostremoved.mix(ch_longreads_hostremoved, ch_input.fasta_short, ch_input.fasta_long)
@@ -274,7 +282,7 @@ workflow TAXPROFILER {
         SUBWORKFLOW: PROFILING STANDARDISATION
     */
     if (params.run_profile_standardisation) {
-        STANDARDISATION_PROFILES(PROFILING.out.classifications, PROFILING.out.profiles, ch_final_dbs, PROFILING.out.motus_version)
+        STANDARDISATION_PROFILES(PROFILING.out.classifications, PROFILING.out.profiles, ch_final_dbs)
         ch_versions = ch_versions.mix(STANDARDISATION_PROFILES.out.versions)
     }
 

@@ -346,26 +346,46 @@
                     "description": "Turn on short-read host removal",
                     "help_text": "Turns on the ability to remove short-reads from the that derived from a known organism, using Bowtie2 and samtools\n\nThis subworkflow is useful to remove reads that may come from a host, or a known contamination like the human reference genome. Human DNA contamination of (microbial) reference genomes is well known, so removal of these prior profiling both reduces the risks of false positives, and in _some cases_ a faster runtime (as less reads need to be profiled).\n\nAlternatively, you can include the reference genome within your profiling databases and can turn off this subworkflow, with the trade off of a larger taxonomic profiling database."
                 },
+                "shortread_hostremoval_tool": {
+                    "type": "string",
+                    "default": "deacon",
+                    "fa_icon": "fas fa-hammer",
+                    "description": "Specify which tool to use for short read host removal",
+                    "enum": ["bowtie2", "hostile", "deacon"]
+                },
                 "perform_longread_hostremoval": {
                     "type": "boolean",
                     "fa_icon": "fas fa-toggle-on",
                     "description": "Turn on long-read host removal",
                     "help_text": "Turns on the ability to remove long-reads from the that derived from a known organism, using minimap2 and samtools\n\nThis subworkflow is useful to remove reads that may come from a host, or a known contamination like the human reference genome. Human DNA contamination of (microbial) reference genomes is well known, so removal of these prior profiling both reduces the risks of false positives, and in _some cases_ a faster runtime (as less reads need to be profiled).\n\nAlternatively, you can include the reference genome within your profiling databases and can turn off this subworkflow, with the trade off of a larger taxonomic profiling database."
                 },
+                "longread_hostremoval_tool": {
+                    "type": "string",
+                    "default": "deacon",
+                    "fa_icon": "fas fa-hammer",
+                    "description": "Specify which tool to use for long read host removal",
+                    "enum": ["minimap2", "hostile", "deacon"]
+                },
                 "hostremoval_reference": {
                     "type": "string",
                     "format": "file-path",
                     "exists": true,
                     "fa_icon": "fas fa-file-alt",
-                    "description": "Specify path to single reference FASTA of host(s) genome(s)",
-                    "help_text": "Specify a path to the FASTA file (optionally gzipped) of the reference genome of the organism to be removed.\n\nIf you have two or more host organisms or contaminants you wish to remove, you can concatenate the FASTAs of the different taxa into a single one to provide to the pipeline."
+                    "description": "Specify path to the reference genome FASTA for Deacon or Bowtie2 of host reads to remove.",
+                    "help_text": "Specify a path to the FASTA file (optionally gzipped) of the reference genome of the organism to be removed using Deacon or Bowtie2.\n\nThis is not required for Hostile.\n\nIf you have two or more host organisms or contaminants you wish to remove, you can concatenate the FASTAs of the different taxa into a single one to provide to the pipeline."
+                },
+                "hostremoval_hostile_referencename": {
+                    "type": "string",
+                    "description": "Specify the name of the hostile index supplied, or for Hostile to download",
+                    "fa_icon": "fas fa-address-book",
+                    "help_text": "Hostile provides pre-build index of common organisms. \nIf you have not pre-downloaded the reference index, the pipeline can do this for you.\nHowever in both cases you (self-supply, or download) need to supply the name of the particular index that will be used.\n\n> Modifies tool parameter(s):\n>  - hostile fetch: `--name`"
                 },
                 "shortread_hostremoval_index": {
                     "type": "string",
                     "format": "directory-path",
                     "fa_icon": "fas fa-address-book",
-                    "description": "Specify path to the directory containing pre-made BowTie2 indexes of the host removal reference",
-                    "help_text": "Specify the path to a _directory_ containing pre-made Bowtie2 reference index files (i.e. the directory containing `.bt1`, `.bt2` files etc.). These should sit in the same directory alongside the the reference file specified in `--hostremoval_reference`.\n\nSpecifying premade indices can speed up runtime of the host-removal step, however if not supplied the pipeline will generate the indices for you."
+                    "description": "Specify path to the directory containing pre-made Deacon, Bowtie2 or Hostile indexes of the host removal reference",
+                    "help_text": "Specify path to a pre-made Minimap2 index file or Hostile reference index (i.e., .mmi).\n\nSpecifying a premade index file can speed up runtime of the host-removal step, however if not supplied the pipeline will generate the indices for you.\n\nHostile does not require the reference file, and you should supply the Hostile cache directory (`$HOSTILE_CACHE_DIR`) containing the Hostile index files.\n\nSpecifying premade indices can speed up runtime of the host-removal step, however if not supplied the pipeline will generate (deacon,bowtie2) or download (Hostile) the indices for you."
                 },
                 "longread_hostremoval_index": {
                     "type": "string",
@@ -433,6 +453,17 @@
                     "fa_icon": "fas fa-save",
                     "description": "Turn on saving of Centrifuge-aligned reads",
                     "help_text": "Save mapped (SAM, FASTQ) and unmapped (FASTQ) reads from alignment step of centrifuge in your output results directory.\n\n> Modifies tool parameter(s):\n> - centrifuge: `--un-gz`, `--al-gz`, `--un-conc-gz`, `--al-conc-gz`, `--out-fmt`"
+                },
+                "run_centrifuger": {
+                    "type": "boolean",
+                    "fa_icon": "fas fa-toggle-on",
+                    "description": "Turn on profiling with Centrifuger. Requires database to be present CSV file passed to --databases"
+                },
+                "centrifuger_save_reads": {
+                    "type": "boolean",
+                    "fa_icon": "fas fa-save",
+                    "description": "Turn on saving of Centrifuger-aligned reads",
+                    "help_text": "Save classified and unclassified reads from centrifuger in your output results directory.\n\n> Modifies tool parameter(s):\n> - centrifuger: `--cl`, `--un`"
                 },
                 "run_diamond": {
                     "type": "boolean",
@@ -712,6 +743,34 @@
                     "fa_icon": "fas fa-percent",
                     "description": "Print all mapping information in separate columns (rank, taxon name, taxon ids).",
                     "help_text": "Modifies tool parameter(s):\n- metacache: `-abundances`"
+                },
+                "run_sourmash": {
+                    "type": "boolean",
+                    "description": "Turn on profiling with sourmash."
+                },
+                "sourmash_save_matches": {
+                    "type": "boolean",
+                    "fa_icon": "fas fa-save",
+                    "description": "Save matched signatures from sourmash gather.",
+                    "help_text": "Saves gather matched signatures from the database to a `.sig.zip` file.  Useful for inspecting which specific references were detected.\n\n> Modifies tool parameter(s):\n> - sourmash gather: `--save-matches`"
+                },
+                "sourmash_save_unassigned": {
+                    "type": "boolean",
+                    "fa_icon": "fas fa-save",
+                    "description": "Save unassigned portion of the query signature from sourmash gather.",
+                    "help_text": "Save the portion of the query signature not matched to any reference to a `.sig.zip` file. Useful for identifying unclassified content.\n\n> Modifies tool parameter(s):\n> - sourmash gather: `--output-unassigned`"
+                },
+                "sourmash_save_prefetch": {
+                    "type": "boolean",
+                    "fa_icon": "fas fa-save",
+                    "description": "Saves all signatures matched during gather's internal prefetch step to a signature file.\n\n> Modifies tool parameter(s):\n> - sourmash gather: `--save-prefetch`",
+                    "help_text": "`."
+                },
+                "sourmash_save_prefetch_csv": {
+                    "type": "boolean",
+                    "fa_icon": "fas fa-save",
+                    "description": "Save sourmash gather prefetch results as a CSV.",
+                    "help_text": "Saves prefetch results from gather as a CSV, with information from all prefetch-matched signatures.\n\n> Modifies tool parameter(s):\n> - sourmash gather: `--save-prefetch-csv`"
                 }
             },
             "fa_icon": "fas fa-align-center"
@@ -931,7 +990,7 @@
                 },
                 "trace_report_suffix": {
                     "type": "string",
-                    "fa_icon": "far calendar",
+                    "fa_icon": "far fa-calendar",
                     "description": "Suffix to add to the trace report filename. Default is the date and time in the format yyyy-MM-dd_HH-mm-ss.",
                     "hidden": true
                 },
