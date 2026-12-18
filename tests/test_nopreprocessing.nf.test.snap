@@ -551,7 +551,7 @@
                 "sylph/db1/ERR3201952_ERR3201952_db1.sylphmpa"
             ]
         ],
-        "timestamp": "2026-09-24T08:42:42.820287102",
+        "timestamp": "2026-12-18T11:37:30.920400532",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
@@ -572,10 +572,10 @@
                 "2613_ERR5766181_db4.centrifuger.report.tsv contains string 'Homo_sapiens': true"
             ]
         ],
-        "timestamp": "2026-07-06T22:17:33.199491",
+        "timestamp": "2026-12-18T11:37:31.811014468",
         "meta": {
-            "nf-test": "0.9.4",
-            "nextflow": "26.04.0"
+            "nf-test": "0.9.5",
+            "nextflow": "26.04.6"
         }
     },
     "ganon": {
@@ -624,10 +624,10 @@
                 "2613_ERR5766181_db1.ganon_report.tre:md5,7f0dca3f162b404848b611d9cdb4ffb0"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:09.177265",
+        "timestamp": "2026-12-18T11:37:32.064857047",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "metacache": {
@@ -637,10 +637,10 @@
                 "ERR3201952_ERR3201952_db1.mapping.txt contains string 'Penicillium roqueforti': true"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:10.617264",
+        "timestamp": "2026-12-18T11:37:32.903839627",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "kaiju": {
@@ -674,10 +674,10 @@
             "ERR3201952_ERR3201952_db7.kaijutable.txt contains string '10239':true",
             "ERR3201952_ERR3201952_db7.kaiju.tsv contains string 'ERR3201952.3334323':true"
         ],
-        "timestamp": "2026-07-22T15:15:10.244642",
+        "timestamp": "2026-12-18T11:37:32.692224603",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "bracken": {
@@ -695,10 +695,10 @@
                 "2613_ERR5766181_db1.bracken.tsv:md5,2d3022913990b29d929f4177b52bc008"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:07.754374",
+        "timestamp": "2026-12-18T11:37:30.949012598",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "diamond": {
@@ -734,10 +734,10 @@
             "2614_ERR3201952_db3.diamond.tsv contains string 'ERR3201952.1276975':true",
             "ERR3201952_ERR3201952_db3.diamond.tsv contains string 'ERR3201952.1276975':true"
         ],
-        "timestamp": "2026-07-22T15:15:09.044411",
+        "timestamp": "2026-12-18T11:37:32.00102705",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "metaphlan": {
@@ -779,10 +779,10 @@
                 "2613_ERR5766181_metaphlan4.metaphlan_profile.txt contains string 'clade_name': true"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:10.734038",
+        "timestamp": "2026-12-18T11:37:32.958630499",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "sylph": {
@@ -800,10 +800,10 @@
                 "ERR3201952_ERR3201952_db1.sylphmpa:md5,902af46f2bfff0858f6e1a672f2f7178"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:10.80297",
+        "timestamp": "2026-12-18T11:37:32.989372576",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "-profile test_nopreprocessing": {
@@ -893,11 +893,11 @@
                     "untar": 1.34
                 },
                 "Workflow": {
-                    "nf-core/taxprofiler": "v2.0.2dev"
+                    "nf-core/taxprofiler": "v3.0.0"
                 }
             }
         ],
-        "timestamp": "2026-09-24T08:42:42.71839442",
+        "timestamp": "2026-12-18T11:37:30.897544582",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
@@ -911,10 +911,10 @@
             "2612_ERR5766180_db2.kraken2.kraken2.report.txt contains string:'Saccharomyces cerevisiae S288C':true",
             "2613_ERR5766181_db2.kraken2.kraken2.report.txt contains string:'Saccharomyces cerevisiae S288C':true"
         ],
-        "timestamp": "2026-07-22T15:15:10.441469",
+        "timestamp": "2026-12-18T11:37:32.808334056",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "centrifuge": {
@@ -938,10 +938,10 @@
                 "2613_ERR5766181_db3.centrifuge.txt contains string 'Homo sapiens': true"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:08.80334",
+        "timestamp": "2026-12-18T11:37:31.458118363",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "sourmash": {
@@ -975,7 +975,7 @@
                 "2613_ERR5766181_db1.sourmash.gather.with-lineages.csv.gz contains 'Penicillium roqueforti': true"
             ]
         ],
-        "timestamp": "2026-10-14T19:25:13.699809271",
+        "timestamp": "2026-12-18T11:37:33.052115846",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.6"
@@ -990,10 +990,10 @@
                 "ERR3201952.tsv:md5,2f4e7a4cb46beff1c7059471a9ce0799"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:10.527646",
+        "timestamp": "2026-12-18T11:37:32.855916227",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "kmcp": {
@@ -1006,10 +1006,10 @@
                 "2613_ERR5766181_db1.kmcp.profile:md5,836b26ea68ab5d2cd98868c3a480dc02"
             ]
         ],
-        "timestamp": "2026-07-22T15:15:10.326104",
+        "timestamp": "2026-12-18T11:37:32.722246634",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     }
 }

@@ -1,6 +1,6 @@
 {
     "@context": [
-        "https://w3id.org/ro/crate/1.1/context",
+        "https://w3id.org/ro/crate/1.2/context",
         {
             "GithubService": "https://w3id.org/ro/terms/test#GithubService",
             "JenkinsService": "https://w3id.org/ro/terms/test#JenkinsService",
@@ -115,7 +115,7 @@
             },
             "conformsTo": [
                 {
-                    "@id": "https://w3id.org/ro/crate/1.1"
+                    "@id": "https://w3id.org/ro/crate/1.2"
                 },
                 {
                     "@id": "https://w3id.org/workflowhub/workflow-ro-crate/1.0"
@@ -143,7 +143,7 @@
                     "@id": "#e15313ee-a6d7-46f3-958c-ccae1f44d684"
                 },
                 {
-                    "@id": "#ee7a52d1-b247-46df-a312-2daf7d69eb4d"
+                    "@id": "https://orcid.org/0009-0007-5443-3994"
                 }
             ],
             "dateCreated": "",
@@ -187,8 +187,13 @@
             "sdPublisher": {
                 "@id": "https://nf-co.re/"
             },
-            "url": ["https://github.com/nf-core/taxprofiler", "https://nf-co.re/taxprofiler/dev/"],
-            "version": ["2.0.2dev"]
+            "url": [
+                "https://github.com/nf-core/taxprofiler",
+                "https://nf-co.re/taxprofiler/3.0.0/"
+            ],
+            "version": [
+                "3.0.0"
+            ]
         },
         {
             "@id": "https://w3id.org/workflowhub/workflow-ro-crate#nextflow",
@@ -200,7 +205,7 @@
             "url": {
                 "@id": "https://www.nextflow.io/"
             },
-            "version": "!>=25.10.4"
+            "version": "!>=26.04.6"
         },
         {
             "@id": "https://w3id.org/workflowhub/workflow-ro-crate/1.1",
@@ -371,7 +376,7 @@
         {
             "@id": "https://orcid.org/0000-0001-5585-6277",
             "@type": "Person",
-            "affiliation": "Leibniz Institute for Natural Product Research and Infection Biology - Hans Kn\u00f6ll Institute, Jena, Germany; Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany",
+            "affiliation": "Leibniz Institute for Natural Product Research and Infection Biology - Hans Knöll Institute, Jena, Germany; Max Planck Institute for Evolutionary Anthropology, Leipzig, Germany",
             "email": "jfy133@gmail.com",
             "name": "James A. Fellows Yates",
             "url": "https://github.com/jfy133"
@@ -380,14 +385,14 @@
             "@id": "https://orcid.org/0009-0006-0893-3771",
             "@type": "Person",
             "affiliation": "Karolinska Institutet/Karolinska University Hospital/Clinical Genomics SciLifeLab, Solna, Sweden",
-            "email": "sofia.stamouli@scilifelab.se",
+            "email": "91951607+sofstam@users.noreply.github.com",
             "name": "Sofia Stamouli",
             "url": "https://github.com/sofstam"
         },
         {
             "@id": "#e15313ee-a6d7-46f3-958c-ccae1f44d684",
             "@type": "Person",
-            "affiliation": "Unseen Bio ApS, Copenhagen, Denmark\u200b",
+            "affiliation": "Unseen Bio ApS, Copenhagen, Denmark​",
             "email": "midnighter@posteo.net",
             "name": "Moritz E. Beber",
             "url": "https://github.com/Midnighter"
@@ -399,6 +404,13 @@
             "email": "64467552+LilyAnderssonLee@users.noreply.github.com",
             "name": "Lili Andersson-Li",
             "url": "https://github.com/LilyAnderssonLee"
+        },
+        {
+            "@id": "https://orcid.org/0009-0007-5443-3994",
+            "@type": "Person",
+            "email": "haris.spyridis@yahoo.com",
+            "name": "Haris Spyridis",
+            "url": "https://github.com/haris18s"
         }
     ]
 }

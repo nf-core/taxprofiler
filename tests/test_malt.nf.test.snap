@@ -99,10 +99,10 @@
                 "pipeline_info/nf_core_taxprofiler_software_mqc_versions.yml"
             ]
         ],
-        "timestamp": "2026-07-23T10:24:53.92337",
+        "timestamp": "2026-12-18T11:51:53.733705807",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "-profile test_malt": {
@@ -124,14 +124,14 @@
                     "untar": 1.34
                 },
                 "Workflow": {
-                    "nf-core/taxprofiler": "v2.0.2dev"
+                    "nf-core/taxprofiler": "v3.0.0"
                 }
             }
         ],
-        "timestamp": "2026-07-23T10:24:53.867491",
+        "timestamp": "2026-12-18T11:51:53.711042566",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     },
     "malt": {
@@ -153,10 +153,10 @@
                 "2612_2.merged.rma6 file size more than '600000': true"
             ]
         ],
-        "timestamp": "2026-07-23T10:24:54.04313",
+        "timestamp": "2026-12-18T11:51:53.768829081",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.3"
+            "nextflow": "26.04.6"
         }
     }
 }
