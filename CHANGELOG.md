@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [#767](https://github.com/nf-core/taxprofiler/pull/767) Fixed Nextflow strict syntax warnings in `main.nf` and local subworkflows (by @haris18s).
 - [#758](https://github.com/nf-core/taxprofiler/pull/758) Fixed Nextflow strict syntax warnings in modules (@sofstam in PR)
 - [#782](https://github.com/nf-core/taxprofiler/pull/782) Fixed empty `analysis_ready_fastqs/` after host removal with minimap2, hostile or deacon, and deacon outputs of runs from the same sample overwriting each other (by @stev004)
+- [#794](https://github.com/nf-core/taxprofiler/pull/794) Fixed `analysis_ready_fastqs/` holding the separate runs of a merged sample next to its merged reads when run merging is on (by @assemkadry)
 
 ### `Changed`
 
